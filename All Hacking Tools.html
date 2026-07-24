@@ -1,0 +1,1200 @@
+<!DOCTYPE html>
+<!-- saved from url=(0022)https://myhackbox.com/ -->
+<html lang="en-US" prefix="og: https://ogp.me/ns#" data-darkreader-mode="dynamic" data-darkreader-scheme="dark" data-darkreader-proxy-injected="true"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><style class="darkreader darkreader--fallback" media="screen"></style><style class="darkreader darkreader--user-agent" media="screen">@layer {
+html {
+    background-color: var(--darkreader-background-ffffff, #181a1b) !important;
+}
+html {
+    color-scheme: dark !important;
+}
+iframe {
+    color-scheme: dark !important;
+}
+html, body {
+    background-color: var(--darkreader-background-ffffff, #181a1b);
+}
+html, body {
+    border-color: var(--darkreader-border-4c4c4c, #736b5e);
+    color: var(--darkreader-text-000000, #e8e6e3);
+}
+a {
+    color: var(--darkreader-text-0040ff, #3391ff);
+}
+table {
+    border-color: var(--darkreader-border-808080, #545b5e);
+}
+mark {
+    color: var(--darkreader-text-000000, #e8e6e3);
+}
+::placeholder {
+    color: var(--darkreader-text-a9a9a9, #b2aba1);
+}
+input:-webkit-autofill,
+textarea:-webkit-autofill,
+select:-webkit-autofill {
+    background-color: var(--darkreader-background-faffbd, #404400) !important;
+    color: var(--darkreader-text-000000, #e8e6e3) !important;
+}
+::selection {
+    background-color: var(--darkreader-background-0060d4, #004daa) !important;
+    color: var(--darkreader-text-ffffff, #e8e6e3) !important;
+}
+::-moz-selection {
+    background-color: var(--darkreader-background-0060d4, #004daa) !important;
+    color: var(--darkreader-text-ffffff, #e8e6e3) !important;
+}
+}</style><style class="darkreader darkreader--text" media="screen"></style><style class="darkreader darkreader--invert" media="screen">.jfk-bubble.gtx-bubble, .captcheck_answer_label > input + img, span#closed_text > img[src^="https://www.gstatic.com/images/branding/googlelogo"], span[data-href^="https://www.hcaptcha.com/"] > #icon, img.Wirisformula, a[data-testid="headerMediumLogo"]>svg, .d2l-navigation-link-image-container, .d2l-iframe-loading-container {
+    filter: invert(100%) hue-rotate(180deg) contrast(90%) !important;
+}</style><style class="darkreader darkreader--inline" media="screen">[data-darkreader-inline-bgcolor] {
+  background-color: var(--darkreader-inline-bgcolor) !important;
+}
+[data-darkreader-inline-bgimage] {
+  background-image: var(--darkreader-inline-bgimage) !important;
+}
+[data-darkreader-inline-border] {
+  border-color: var(--darkreader-inline-border) !important;
+}
+[data-darkreader-inline-border-bottom] {
+  border-bottom-color: var(--darkreader-inline-border-bottom) !important;
+}
+[data-darkreader-inline-border-left] {
+  border-left-color: var(--darkreader-inline-border-left) !important;
+}
+[data-darkreader-inline-border-right] {
+  border-right-color: var(--darkreader-inline-border-right) !important;
+}
+[data-darkreader-inline-border-top] {
+  border-top-color: var(--darkreader-inline-border-top) !important;
+}
+[data-darkreader-inline-boxshadow] {
+  box-shadow: var(--darkreader-inline-boxshadow) !important;
+}
+[data-darkreader-inline-color] {
+  color: var(--darkreader-inline-color) !important;
+}
+[data-darkreader-inline-fill] {
+  fill: var(--darkreader-inline-fill) !important;
+}
+[data-darkreader-inline-stroke] {
+  stroke: var(--darkreader-inline-stroke) !important;
+}
+[data-darkreader-inline-outline] {
+  outline-color: var(--darkreader-inline-outline) !important;
+}
+[data-darkreader-inline-stopcolor] {
+  stop-color: var(--darkreader-inline-stopcolor) !important;
+}
+[data-darkreader-inline-bg] {
+  background: var(--darkreader-inline-bg) !important;
+}
+[data-darkreader-inline-border-short] {
+  border: var(--darkreader-inline-border-short) !important;
+}
+[data-darkreader-inline-border-bottom-short] {
+  border-bottom: var(--darkreader-inline-border-bottom-short) !important;
+}
+[data-darkreader-inline-border-left-short] {
+  border-left: var(--darkreader-inline-border-left-short) !important;
+}
+[data-darkreader-inline-border-right-short] {
+  border-right: var(--darkreader-inline-border-right-short) !important;
+}
+[data-darkreader-inline-border-top-short] {
+  border-top: var(--darkreader-inline-border-top-short) !important;
+}
+[data-darkreader-inline-invert] {
+    filter: invert(100%) hue-rotate(180deg);
+}</style><style class="darkreader darkreader--variables" media="screen">:root {
+   --darkreader-neutral-background: var(--darkreader-background-ffffff, #181a1b);
+   --darkreader-neutral-text: var(--darkreader-text-000000, #e8e6e3);
+   --darkreader-selection-background: var(--darkreader-background-0060d4, #004daa);
+   --darkreader-selection-text: var(--darkreader-text-ffffff, #e8e6e3);
+}</style><style class="darkreader darkreader--root-vars" media="screen"></style><script data-no-optimize="1">var litespeed_docref=sessionStorage.getItem("litespeed_docref");litespeed_docref&&(Object.defineProperty(document,"referrer",{get:function(){return litespeed_docref}}),sessionStorage.removeItem("litespeed_docref"));</script>
+	
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- Search Engine Optimization by Rank Math - https://rankmath.com/ -->
+<title>Home Page - My Hack Box</title>
+<meta name="description" content="{{post_excerpt length:24|pre:...}}">
+<meta name="robots" content="index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large">
+<link rel="canonical" href="https://myhackbox.com/">
+<meta property="og:locale" content="en_US">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Home Page - My Hack Box">
+<meta property="og:description" content="{{post_excerpt length:24|pre:...}}">
+<meta property="og:url" content="https://myhackbox.com/">
+<meta property="og:site_name" content="My Hack Box">
+<meta property="og:updated_time" content="2026-03-29T17:40:58+00:00">
+<meta property="article:published_time" content="2026-03-29T17:40:56+00:00">
+<meta property="article:modified_time" content="2026-03-29T17:40:58+00:00">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Home Page - My Hack Box">
+<meta name="twitter:description" content="{{post_excerpt length:24|pre:...}}">
+<meta name="twitter:label1" content="Written by">
+<meta name="twitter:data1" content="blackwolf">
+<meta name="twitter:label2" content="Time to read">
+<meta name="twitter:data2" content="Less than a minute">
+<script type="application/ld+json" class="rank-math-schema">{"@context":"https://schema.org","@graph":[{"@type":["Person","Organization"],"@id":"https://myhackbox.com/#person","name":"My Hack Box","logo":{"@type":"ImageObject","@id":"https://myhackbox.com/#logo","url":"https://myhackbox.com/wp-content/uploads/2026/03/cropped-Logo-150x92.webp","contentUrl":"https://myhackbox.com/wp-content/uploads/2026/03/cropped-Logo-150x92.webp","caption":"My Hack Box","inLanguage":"en-US"},"image":{"@type":"ImageObject","@id":"https://myhackbox.com/#logo","url":"https://myhackbox.com/wp-content/uploads/2026/03/cropped-Logo-150x92.webp","contentUrl":"https://myhackbox.com/wp-content/uploads/2026/03/cropped-Logo-150x92.webp","caption":"My Hack Box","inLanguage":"en-US"}},{"@type":"WebSite","@id":"https://myhackbox.com/#website","url":"https://myhackbox.com","name":"My Hack Box","publisher":{"@id":"https://myhackbox.com/#person"},"inLanguage":"en-US","potentialAction":{"@type":"SearchAction","target":"https://myhackbox.com/?s={search_term_string}","query-input":"required name=search_term_string"}},{"@type":"ImageObject","@id":"{{featured_image key:url}}","url":"{{featured_image key:url}}","width":"200","height":"200","inLanguage":"en-US"},{"@type":"WebPage","@id":"https://myhackbox.com/#webpage","url":"https://myhackbox.com/","name":"Home Page - My Hack Box","datePublished":"2026-03-29T17:40:56+00:00","dateModified":"2026-03-29T17:40:58+00:00","about":{"@id":"https://myhackbox.com/#person"},"isPartOf":{"@id":"https://myhackbox.com/#website"},"primaryImageOfPage":{"@id":"{{featured_image key:url}}"},"inLanguage":"en-US"},{"@type":"Person","@id":"https://myhackbox.com/author/blackwolf/","name":"blackwolf","url":"https://myhackbox.com/author/blackwolf/","image":{"@type":"ImageObject","@id":"https://myhackbox.com/wp-content/litespeed/avatar/6b87eabd9e810745605c687bfdbb365e.jpg?ver=1774721860","url":"https://myhackbox.com/wp-content/litespeed/avatar/6b87eabd9e810745605c687bfdbb365e.jpg?ver=1774721860","caption":"blackwolf","inLanguage":"en-US"},"sameAs":["https://myhackbox.com"]},{"@type":"Article","headline":"Home Page - My Hack Box","datePublished":"2026-03-29T17:40:56+00:00","dateModified":"2026-03-29T17:40:58+00:00","author":{"@id":"https://myhackbox.com/author/blackwolf/","name":"blackwolf"},"publisher":{"@id":"https://myhackbox.com/#person"},"description":"{{post_excerpt length:24|pre:...}}","name":"Home Page - My Hack Box","@id":"https://myhackbox.com/#richSnippet","isPartOf":{"@id":"https://myhackbox.com/#webpage"},"image":{"@id":"{{featured_image key:url}}"},"inLanguage":"en-US","mainEntityOfPage":{"@id":"https://myhackbox.com/#webpage"}}]}</script>
+<!-- /Rank Math WordPress SEO plugin -->
+
+<link href="https://fonts.gstatic.com/" crossorigin="" rel="preconnect">
+<link href="https://fonts.googleapis.com/" crossorigin="" rel="preconnect">
+<link rel="alternate" type="application/rss+xml" title="My Hack Box » Feed" href="https://myhackbox.com/feed/">
+<link rel="alternate" title="oEmbed (JSON)" type="application/json+oembed" href="https://myhackbox.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fmyhackbox.com%2F">
+<link rel="alternate" title="oEmbed (XML)" type="text/xml+oembed" href="https://myhackbox.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fmyhackbox.com%2F&amp;format=xml">
+<style id="wp-img-auto-sizes-contain-inline-css">
+img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
+/*# sourceURL=wp-img-auto-sizes-contain-inline-css */
+</style><style class="darkreader darkreader--sync" media="screen"></style>
+<link rel="stylesheet" id="dashicons-css" href="./Home Page - My Hack Box_files/dashicons.min.css" media="all"><style class="darkreader darkreader--sync" media="screen"></style>
+<link rel="stylesheet" id="admin-bar-css" href="./Home Page - My Hack Box_files/admin-bar.min.css" media="all"><style class="darkreader darkreader--sync" media="screen"></style>
+<style id="admin-bar-inline-css">
+
+		@media screen { html { margin-top: 32px !important; } }
+		@media screen and ( max-width: 782px ) { html { margin-top: 46px !important; } }
+	
+@media print { #wpadminbar { display:none; } }
+/*# sourceURL=admin-bar-inline-css */
+</style><style class="darkreader darkreader--sync" media="screen"></style>
+<style id="wp-emoji-styles-inline-css">
+
+	img.wp-smiley, img.emoji {
+		display: inline !important;
+		border: none !important;
+		box-shadow: none !important;
+		height: 1em !important;
+		width: 1em !important;
+		margin: 0 0.07em !important;
+		vertical-align: -0.1em !important;
+		background: none !important;
+		padding: 0 !important;
+	}
+/*# sourceURL=wp-emoji-styles-inline-css */
+</style><style class="darkreader darkreader--sync" media="screen"></style>
+<style id="wp-block-library-inline-css">
+:root{--wp-block-synced-color:#7a00df;--wp-block-synced-color--rgb:122,0,223;--wp-bound-block-color:var(--wp-block-synced-color);--wp-editor-canvas-background:#ddd;--wp-admin-theme-color:#007cba;--wp-admin-theme-color--rgb:0,124,186;--wp-admin-theme-color-darker-10:#006ba1;--wp-admin-theme-color-darker-10--rgb:0,107,160.5;--wp-admin-theme-color-darker-20:#005a87;--wp-admin-theme-color-darker-20--rgb:0,90,135;--wp-admin-border-width-focus:2px}@media (min-resolution:192dpi){:root{--wp-admin-border-width-focus:1.5px}}.wp-element-button{cursor:pointer}:root .has-very-light-gray-background-color{background-color:#eee}:root .has-very-dark-gray-background-color{background-color:#313131}:root .has-very-light-gray-color{color:#eee}:root .has-very-dark-gray-color{color:#313131}:root .has-vivid-green-cyan-to-vivid-cyan-blue-gradient-background{background:linear-gradient(135deg,#00d084,#0693e3)}:root .has-purple-crush-gradient-background{background:linear-gradient(135deg,#34e2e4,#4721fb 50%,#ab1dfe)}:root .has-hazy-dawn-gradient-background{background:linear-gradient(135deg,#faaca8,#dad0ec)}:root .has-subdued-olive-gradient-background{background:linear-gradient(135deg,#fafae1,#67a671)}:root .has-atomic-cream-gradient-background{background:linear-gradient(135deg,#fdd79a,#004a59)}:root .has-nightshade-gradient-background{background:linear-gradient(135deg,#330968,#31cdcf)}:root .has-midnight-gradient-background{background:linear-gradient(135deg,#020381,#2874fc)}:root{--wp--preset--font-size--normal:16px;--wp--preset--font-size--huge:42px}.has-regular-font-size{font-size:1em}.has-larger-font-size{font-size:2.625em}.has-normal-font-size{font-size:var(--wp--preset--font-size--normal)}.has-huge-font-size{font-size:var(--wp--preset--font-size--huge)}.has-text-align-center{text-align:center}.has-text-align-left{text-align:left}.has-text-align-right{text-align:right}.has-fit-text{white-space:nowrap!important}#end-resizable-editor-section{display:none}.aligncenter{clear:both}.items-justified-left{justify-content:flex-start}.items-justified-center{justify-content:center}.items-justified-right{justify-content:flex-end}.items-justified-space-between{justify-content:space-between}.screen-reader-text{border:0;clip-path:inset(50%);height:1px;margin:-1px;overflow:hidden;padding:0;position:absolute;width:1px;word-wrap:normal!important}.screen-reader-text:focus{background-color:#ddd;clip-path:none;color:#444;display:block;font-size:1em;height:auto;left:5px;line-height:normal;padding:15px 23px 14px;text-decoration:none;top:5px;width:auto;z-index:100000}html :where(.has-border-color){border-style:solid}html :where([style*=border-top-color]){border-top-style:solid}html :where([style*=border-right-color]){border-right-style:solid}html :where([style*=border-bottom-color]){border-bottom-style:solid}html :where([style*=border-left-color]){border-left-style:solid}html :where([style*=border-width]){border-style:solid}html :where([style*=border-top-width]){border-top-style:solid}html :where([style*=border-right-width]){border-right-style:solid}html :where([style*=border-bottom-width]){border-bottom-style:solid}html :where([style*=border-left-width]){border-left-style:solid}html :where(img[class*=wp-image-]){height:auto;max-width:100%}:where(figure){margin:0 0 1em}html :where(.is-position-sticky){--wp-admin--admin-bar--position-offset:var(--wp-admin--admin-bar--height,0px)}@media screen and (max-width:600px){html :where(.is-position-sticky){--wp-admin--admin-bar--position-offset:0px}}
+
+/*# sourceURL=wp-block-library-inline-css */
+</style><style class="darkreader darkreader--sync" media="screen"></style>
+<style id="wp-block-heading-inline-css">
+h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-background,h3:where(.wp-block-heading).has-background,h4:where(.wp-block-heading).has-background,h5:where(.wp-block-heading).has-background,h6:where(.wp-block-heading).has-background{padding:1.25em 2.375em}h1.has-text-align-left[style*=writing-mode]:where([style*=vertical-lr]),h1.has-text-align-right[style*=writing-mode]:where([style*=vertical-rl]),h2.has-text-align-left[style*=writing-mode]:where([style*=vertical-lr]),h2.has-text-align-right[style*=writing-mode]:where([style*=vertical-rl]),h3.has-text-align-left[style*=writing-mode]:where([style*=vertical-lr]),h3.has-text-align-right[style*=writing-mode]:where([style*=vertical-rl]),h4.has-text-align-left[style*=writing-mode]:where([style*=vertical-lr]),h4.has-text-align-right[style*=writing-mode]:where([style*=vertical-rl]),h5.has-text-align-left[style*=writing-mode]:where([style*=vertical-lr]),h5.has-text-align-right[style*=writing-mode]:where([style*=vertical-rl]),h6.has-text-align-left[style*=writing-mode]:where([style*=vertical-lr]),h6.has-text-align-right[style*=writing-mode]:where([style*=vertical-rl]){rotate:180deg}
+/*# sourceURL=https://myhackbox.com/wp-includes/blocks/heading/style.min.css */
+</style><style class="darkreader darkreader--sync" media="screen"></style>
+<style id="wp-block-tag-cloud-inline-css">
+.wp-block-tag-cloud{box-sizing:border-box}.wp-block-tag-cloud.aligncenter{justify-content:center;text-align:center}.wp-block-tag-cloud a{display:inline-block;margin-right:5px}.wp-block-tag-cloud span{display:inline-block;margin-left:5px;text-decoration:none}:root :where(.wp-block-tag-cloud.is-style-outline){display:flex;flex-wrap:wrap;gap:1ch}:root :where(.wp-block-tag-cloud.is-style-outline a){border:1px solid;font-size:unset!important;margin-right:0;padding:1ch 2ch;text-decoration:none!important}
+/*# sourceURL=https://myhackbox.com/wp-includes/blocks/tag-cloud/style.min.css */
+</style><style class="darkreader darkreader--sync" media="screen"></style>
+<style id="wp-block-paragraph-inline-css">
+.is-small-text{font-size:.875em}.is-regular-text{font-size:1em}.is-large-text{font-size:2.25em}.is-larger-text{font-size:3em}.has-drop-cap:not(:focus):first-letter{float:left;font-size:8.4em;font-style:normal;font-weight:100;line-height:.68;margin:.05em .1em 0 0;text-transform:uppercase}body.rtl .has-drop-cap:not(:focus):first-letter{float:none;margin-left:.1em}p.has-drop-cap.has-background{overflow:hidden}:root :where(p.has-background){padding:1.25em 2.375em}:where(p.has-text-color:not(.has-link-color)) a{color:inherit}p.has-text-align-left[style*="writing-mode:vertical-lr"],p.has-text-align-right[style*="writing-mode:vertical-rl"]{rotate:180deg}
+/*# sourceURL=https://myhackbox.com/wp-includes/blocks/paragraph/style.min.css */
+</style><style class="darkreader darkreader--sync" media="screen"></style>
+<style id="wp-block-quote-inline-css">
+.wp-block-quote{box-sizing:border-box;overflow-wrap:break-word}.wp-block-quote.is-large:where(:not(.is-style-plain)),.wp-block-quote.is-style-large:where(:not(.is-style-plain)){margin-bottom:1em;padding:0 1em}.wp-block-quote.is-large:where(:not(.is-style-plain)) p,.wp-block-quote.is-style-large:where(:not(.is-style-plain)) p{font-size:1.5em;font-style:italic;line-height:1.6}.wp-block-quote.is-large:where(:not(.is-style-plain)) cite,.wp-block-quote.is-large:where(:not(.is-style-plain)) footer,.wp-block-quote.is-style-large:where(:not(.is-style-plain)) cite,.wp-block-quote.is-style-large:where(:not(.is-style-plain)) footer{font-size:1.125em;text-align:right}.wp-block-quote>cite{display:block}
+/*# sourceURL=https://myhackbox.com/wp-includes/blocks/quote/style.min.css */
+</style><style class="darkreader darkreader--sync" media="screen"></style>
+
+<style id="classic-theme-styles-inline-css">
+/*! This file is auto-generated */
+.wp-block-button__link{color:#fff;background-color:#32373c;border-radius:9999px;box-shadow:none;text-decoration:none;padding:calc(.667em + 2px) calc(1.333em + 2px);font-size:1.125em}.wp-block-file__button{background:#32373c;color:#fff;text-decoration:none}
+/*# sourceURL=/wp-includes/css/classic-themes.min.css */
+</style><style class="darkreader darkreader--sync" media="screen"></style>
+<style id="global-styles-inline-css">
+:root{--wp--preset--aspect-ratio--square: 1;--wp--preset--aspect-ratio--4-3: 4/3;--wp--preset--aspect-ratio--3-4: 3/4;--wp--preset--aspect-ratio--3-2: 3/2;--wp--preset--aspect-ratio--2-3: 2/3;--wp--preset--aspect-ratio--16-9: 16/9;--wp--preset--aspect-ratio--9-16: 9/16;--wp--preset--color--black: #000000;--wp--preset--color--cyan-bluish-gray: #abb8c3;--wp--preset--color--white: #ffffff;--wp--preset--color--pale-pink: #f78da7;--wp--preset--color--vivid-red: #cf2e2e;--wp--preset--color--luminous-vivid-orange: #ff6900;--wp--preset--color--luminous-vivid-amber: #fcb900;--wp--preset--color--light-green-cyan: #7bdcb5;--wp--preset--color--vivid-green-cyan: #00d084;--wp--preset--color--pale-cyan-blue: #8ed1fc;--wp--preset--color--vivid-cyan-blue: #0693e3;--wp--preset--color--vivid-purple: #9b51e0;--wp--preset--color--background: var(--background);--wp--preset--color--background-1: var(--background-1);--wp--preset--color--text-1: var(--text-1);--wp--preset--color--text-2: var(--text-2);--wp--preset--color--link-text: var(--link-text);--wp--preset--color--color-background: var(--color-background);--wp--preset--color--color-background-hover: var(--color-background-hover);--wp--preset--color--border-color: var(--border-color);--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple: linear-gradient(135deg,rgb(6,147,227) 0%,rgb(155,81,224) 100%);--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan: linear-gradient(135deg,rgb(122,220,180) 0%,rgb(0,208,130) 100%);--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange: linear-gradient(135deg,rgb(252,185,0) 0%,rgb(255,105,0) 100%);--wp--preset--gradient--luminous-vivid-orange-to-vivid-red: linear-gradient(135deg,rgb(255,105,0) 0%,rgb(207,46,46) 100%);--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray: linear-gradient(135deg,rgb(238,238,238) 0%,rgb(169,184,195) 100%);--wp--preset--gradient--cool-to-warm-spectrum: linear-gradient(135deg,rgb(74,234,220) 0%,rgb(151,120,209) 20%,rgb(207,42,186) 40%,rgb(238,44,130) 60%,rgb(251,105,98) 80%,rgb(254,248,76) 100%);--wp--preset--gradient--blush-light-purple: linear-gradient(135deg,rgb(255,206,236) 0%,rgb(152,150,240) 100%);--wp--preset--gradient--blush-bordeaux: linear-gradient(135deg,rgb(254,205,165) 0%,rgb(254,45,45) 50%,rgb(107,0,62) 100%);--wp--preset--gradient--luminous-dusk: linear-gradient(135deg,rgb(255,203,112) 0%,rgb(199,81,192) 50%,rgb(65,88,208) 100%);--wp--preset--gradient--pale-ocean: linear-gradient(135deg,rgb(255,245,203) 0%,rgb(182,227,212) 50%,rgb(51,167,181) 100%);--wp--preset--gradient--electric-grass: linear-gradient(135deg,rgb(202,248,128) 0%,rgb(113,206,126) 100%);--wp--preset--gradient--midnight: linear-gradient(135deg,rgb(2,3,129) 0%,rgb(40,116,252) 100%);--wp--preset--font-size--small: 13px;--wp--preset--font-size--medium: 20px;--wp--preset--font-size--large: 36px;--wp--preset--font-size--x-large: 42px;--wp--preset--spacing--20: 0.44rem;--wp--preset--spacing--30: 0.67rem;--wp--preset--spacing--40: 1rem;--wp--preset--spacing--50: 1.5rem;--wp--preset--spacing--60: 2.25rem;--wp--preset--spacing--70: 3.38rem;--wp--preset--spacing--80: 5.06rem;--wp--preset--shadow--natural: 6px 6px 9px rgba(0, 0, 0, 0.2);--wp--preset--shadow--deep: 12px 12px 50px rgba(0, 0, 0, 0.4);--wp--preset--shadow--sharp: 6px 6px 0px rgba(0, 0, 0, 0.2);--wp--preset--shadow--outlined: 6px 6px 0px -3px rgb(255, 255, 255), 6px 6px rgb(0, 0, 0);--wp--preset--shadow--crisp: 6px 6px 0px rgb(0, 0, 0);}:where(.is-layout-flex){gap: 0.5em;}:where(.is-layout-grid){gap: 0.5em;}body .is-layout-flex{display: flex;}.is-layout-flex{flex-wrap: wrap;align-items: center;}.is-layout-flex > :is(*, div){margin: 0;}body .is-layout-grid{display: grid;}.is-layout-grid > :is(*, div){margin: 0;}:where(.wp-block-columns.is-layout-flex){gap: 2em;}:where(.wp-block-columns.is-layout-grid){gap: 2em;}:where(.wp-block-post-template.is-layout-flex){gap: 1.25em;}:where(.wp-block-post-template.is-layout-grid){gap: 1.25em;}.has-black-color{color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-color{color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-color{color: var(--wp--preset--color--white) !important;}.has-pale-pink-color{color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-color{color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-color{color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-color{color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-color{color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-color{color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-color{color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-color{color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-color{color: var(--wp--preset--color--vivid-purple) !important;}.has-black-background-color{background-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-background-color{background-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-background-color{background-color: var(--wp--preset--color--white) !important;}.has-pale-pink-background-color{background-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-background-color{background-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-background-color{background-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-background-color{background-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-background-color{background-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-background-color{background-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-background-color{background-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-background-color{background-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-background-color{background-color: var(--wp--preset--color--vivid-purple) !important;}.has-black-border-color{border-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-border-color{border-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-border-color{border-color: var(--wp--preset--color--white) !important;}.has-pale-pink-border-color{border-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-border-color{border-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-border-color{border-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-border-color{border-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-border-color{border-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-border-color{border-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-border-color{border-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-border-color{border-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-border-color{border-color: var(--wp--preset--color--vivid-purple) !important;}.has-vivid-cyan-blue-to-vivid-purple-gradient-background{background: var(--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple) !important;}.has-light-green-cyan-to-vivid-green-cyan-gradient-background{background: var(--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan) !important;}.has-luminous-vivid-amber-to-luminous-vivid-orange-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange) !important;}.has-luminous-vivid-orange-to-vivid-red-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-orange-to-vivid-red) !important;}.has-very-light-gray-to-cyan-bluish-gray-gradient-background{background: var(--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray) !important;}.has-cool-to-warm-spectrum-gradient-background{background: var(--wp--preset--gradient--cool-to-warm-spectrum) !important;}.has-blush-light-purple-gradient-background{background: var(--wp--preset--gradient--blush-light-purple) !important;}.has-blush-bordeaux-gradient-background{background: var(--wp--preset--gradient--blush-bordeaux) !important;}.has-luminous-dusk-gradient-background{background: var(--wp--preset--gradient--luminous-dusk) !important;}.has-pale-ocean-gradient-background{background: var(--wp--preset--gradient--pale-ocean) !important;}.has-electric-grass-gradient-background{background: var(--wp--preset--gradient--electric-grass) !important;}.has-midnight-gradient-background{background: var(--wp--preset--gradient--midnight) !important;}.has-small-font-size{font-size: var(--wp--preset--font-size--small) !important;}.has-medium-font-size{font-size: var(--wp--preset--font-size--medium) !important;}.has-large-font-size{font-size: var(--wp--preset--font-size--large) !important;}.has-x-large-font-size{font-size: var(--wp--preset--font-size--x-large) !important;}
+/*# sourceURL=global-styles-inline-css */
+</style><style class="darkreader darkreader--sync" media="screen"></style>
+
+<link rel="stylesheet" id="rank-math-css" href="./Home Page - My Hack Box_files/rank-math.css" media="all"><style class="darkreader darkreader--sync" media="screen"></style>
+<link rel="stylesheet" id="generate-style-css" href="./Home Page - My Hack Box_files/main.min.css" media="all"><style class="darkreader darkreader--sync" media="screen"></style>
+<style id="generate-style-inline-css">
+.is-right-sidebar{width:30%;}.is-left-sidebar{width:25%;}.site-content .content-area{width:70%;}@media (max-width: 768px){.main-navigation .menu-toggle,.sidebar-nav-mobile:not(#sticky-placeholder){display:block;}.main-navigation ul,.gen-sidebar-nav,.main-navigation:not(.slideout-navigation):not(.toggled) .main-nav > ul,.has-inline-mobile-toggle #site-navigation .inside-navigation > *:not(.navigation-search):not(.main-nav){display:none;}.nav-align-right .inside-navigation,.nav-align-center .inside-navigation{justify-content:space-between;}}
+.dynamic-author-image-rounded{border-radius:100%;}.dynamic-featured-image, .dynamic-author-image{vertical-align:middle;}.one-container.blog .dynamic-content-template:not(:last-child), .one-container.archive .dynamic-content-template:not(:last-child){padding-bottom:0px;}.dynamic-entry-excerpt > p:last-child{margin-bottom:0px;}
+
+        .menu-toggle .gp-icon {
+            display: none !important;
+        }
+        .menu-toggle .custom-menu-icon {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            height: 100%;
+        }
+        .menu-toggle .custom-menu-icon svg {
+            height: 1.6em;
+            width: 1.6em;
+        }
+    
+/*# sourceURL=generate-style-inline-css */
+</style><style class="darkreader darkreader--sync" media="screen"></style>
+<link rel="stylesheet" id="generate-google-fonts-css" href="./Home Page - My Hack Box_files/css" media="all">
+<link rel="stylesheet" id="litespeed-cache-css" href="./Home Page - My Hack Box_files/litespeed.css" media="all"><style class="darkreader darkreader--sync" media="screen"></style>
+<link rel="stylesheet" id="generatepress-dynamic-css" href="./Home Page - My Hack Box_files/style.min.css" media="all"><style class="darkreader darkreader--sync" media="screen"></style>
+<link rel="stylesheet" id="generate-child-css" href="./Home Page - My Hack Box_files/style.css" media="all"><style class="darkreader darkreader--sync" media="screen"></style>
+<link rel="stylesheet" id="generateblocks-css" href="./Home Page - My Hack Box_files/style-2485.css" media="all"><style class="darkreader darkreader--sync" media="screen"></style>
+<link rel="stylesheet" id="generate-offside-css" href="./Home Page - My Hack Box_files/offside.min.css" media="all"><style class="darkreader darkreader--sync" media="screen"></style>
+<style id="generate-offside-inline-css">
+:root{--gp-slideout-width:265px;}.slideout-navigation.main-navigation{background-color:var(--background);}.slideout-navigation.main-navigation .main-nav ul li a{color:var(--text-1);}.slideout-navigation.main-navigation ul ul{background-color:rgba(0,0,0,0);}.slideout-navigation.main-navigation .main-nav ul ul li a{color:var(--text-1);}.slideout-navigation.main-navigation .main-nav ul li:not([class*="current-menu-"]):hover > a, .slideout-navigation.main-navigation .main-nav ul li:not([class*="current-menu-"]):focus > a, .slideout-navigation.main-navigation .main-nav ul li.sfHover:not([class*="current-menu-"]) > a{color:var(--color-background-hover);background-color:rgba(0,0,0,0);}.slideout-navigation.main-navigation .main-nav ul ul li:not([class*="current-menu-"]):hover > a, .slideout-navigation.main-navigation .main-nav ul ul li:not([class*="current-menu-"]):focus > a, .slideout-navigation.main-navigation .main-nav ul ul li.sfHover:not([class*="current-menu-"]) > a{background-color:rgba(0,0,0,0);}.slideout-navigation.main-navigation .main-nav ul li[class*="current-menu-"] > a{background-color:rgba(0,0,0,0);}.slideout-navigation.main-navigation .main-nav ul ul li[class*="current-menu-"] > a{background-color:rgba(0,0,0,0);}.slideout-navigation, .slideout-navigation a{color:var(--text-1);}.slideout-navigation button.slideout-exit{color:var(--text-1);padding-left:20px;padding-right:20px;}.slide-opened nav.toggled .menu-toggle:before{display:none;}@media (max-width: 768px){.menu-bar-item.slideout-toggle{display:none;}}
+/*# sourceURL=generate-offside-inline-css */
+</style><style class="darkreader darkreader--sync" media="screen"></style>
+<link rel="stylesheet" id="generate-navigation-branding-css" href="./Home Page - My Hack Box_files/navigation-branding-flex.min.css" media="all"><style class="darkreader darkreader--sync" media="screen"></style>
+<style id="generate-navigation-branding-inline-css">
+.main-navigation.has-branding .inside-navigation.grid-container, .main-navigation.has-branding.grid-container .inside-navigation:not(.grid-container){padding:0px 20px 0px 20px;}.main-navigation.has-branding:not(.grid-container) .inside-navigation:not(.grid-container) .navigation-branding{margin-left:10px;}.navigation-branding img, .site-logo.mobile-header-logo img{height:55px;width:auto;}.navigation-branding .main-title{line-height:55px;}@media (max-width: 768px){.main-navigation.has-branding.nav-align-center .menu-bar-items, .main-navigation.has-sticky-branding.navigation-stick.nav-align-center .menu-bar-items{margin-left:auto;}.navigation-branding{margin-right:auto;margin-left:10px;}.navigation-branding .main-title, .mobile-header-navigation .site-logo{margin-left:10px;}.main-navigation.has-branding .inside-navigation.grid-container{padding:0px;}}
+/*# sourceURL=generate-navigation-branding-inline-css */
+</style><style class="darkreader darkreader--sync" media="screen"></style>
+<script src="./Home Page - My Hack Box_files/jquery.min.js.download" id="jquery-core-js"></script><meta name="darkreader" content="a220f2963fb8415ebd0166db5ce42fdf"><style class="darkreader darkreader--override" media="screen">.vimvixen-hint {
+    background-color: var(--darkreader-background-ffd76e, #684b00) !important;
+    border-color: var(--darkreader-background-c59d00, #9e7e00) !important;
+    color: var(--darkreader-text-302505, #d7d4cf) !important;
+}
+#vimvixen-console-frame {
+    color-scheme: light !important;
+}
+::placeholder {
+    opacity: 0.5 !important;
+}
+#edge-translate-panel-body,
+.MuiTypography-body1,
+.nfe-quote-text {
+    color: var(--darkreader-neutral-text) !important;
+}
+gr-main-header {
+    background-color: var(--darkreader-background-add8e6, #1b4958) !important;
+}
+.tou-z65h9k,
+.tou-mignzq,
+.tou-1b6i2ox,
+.tou-lnqlqk {
+    background-color: var(--darkreader-neutral-background) !important;
+}
+.tou-75mvi {
+    background-color: var(--darkreader-background-cfecf5, #0f3a47) !important;
+}
+.tou-ta9e87,
+.tou-1w3fhi0,
+.tou-1b8t2us,
+.tou-py7lfi,
+.tou-1lpmd9d,
+.tou-1frrtv8,
+.tou-17ezmgn {
+    background-color: var(--darkreader-background-f5f5f5, #1e2021) !important;
+}
+.tou-uknfeu {
+    background-color: var(--darkreader-background-faedda, #432c09) !important;
+}
+.tou-6i3zyv {
+    background-color: var(--darkreader-background-85c3d8, #245d70) !important;
+}
+div.mermaid-viewer-control-panel .btn {
+    background-color: var(--darkreader-neutral-background);
+    fill: var(--darkreader-neutral-text);
+}
+svg g rect.er {
+    fill: var(--darkreader-neutral-background) !important;
+}
+svg g rect.er.entityBox {
+    fill: var(--darkreader-neutral-background) !important;
+}
+svg g rect.er.attributeBoxOdd {
+    fill: var(--darkreader-neutral-background) !important;
+}
+svg g rect.er.attributeBoxEven {
+    fill: var(--darkreader-selection-background);
+    fill-opacity: 0.8 !important;
+}
+svg rect.er.relationshipLabelBox {
+    fill: var(--darkreader-neutral-background) !important;
+}
+svg g g.nodes rect,
+svg g g.nodes polygon {
+    fill: var(--darkreader-neutral-background) !important;
+}
+svg g rect.task {
+    fill: var(--darkreader-selection-background) !important;
+}
+svg line.messageLine0,
+svg line.messageLine1 {
+    stroke: var(--darkreader-neutral-text) !important;
+}
+div.mermaid .actor {
+    fill: var(--darkreader-neutral-background) !important;
+}
+mitid-authenticators-code-app > .code-app-container {
+    background-color: white !important;
+    padding-top: 1rem;
+}
+iframe#unpaywall[src$="unpaywall.html"] {
+    color-scheme: light !important;
+}
+select {
+    --darkreader-bg--form-control-background-color: rgba(22, 22, 22, 0) !important;
+}
+body#tumblr {
+    --darkreader-bg--secondary-accent: 31, 32, 34 !important;
+    --darkreader-bg--white: 23, 23, 23 !important;
+    --darkreader-text--black: 228, 224, 218 !important;
+}
+:host {
+    --d2l-border-color: var(--darkreader-bg--d2l-color-gypsum) !important;
+    --d2l-button-icon-background-color-hover: var(--darkreader-bg--d2l-color-gypsum) !important;
+    --d2l-color-ferrite: var(--darkreader-neutral-text) !important;
+    --d2l-color-sylvite: var(--darkreader-bg--d2l-color-sylvite) !important;
+    --d2l-dropdown-background-color: var(--darkreader-neutral-background) !important;
+    --d2l-dropdown-border-color: var(--darkreader-border--d2l-color-mica) !important;
+    --d2l-input-backgroud-color: var(--darkreader-neutral-background) !important;
+    --d2l-menu-border-color: var(--darkreader-bg--d2l-color-gypsum) !important;
+    --d2l-tooltip-background-color: var(--darkreader-neutral-background) !important;
+    --d2l-tooltip-border-color: var(--darkreader-bg--d2l-color-gypsum) !important;
+}
+:host([_floating]) .d2l-floating-buttons-container {
+    background-color: var(--darkreader-neutral-background) !important;
+    border-top-color: var(--darkreader-border--d2l-color-mica) !important;
+    opacity: 0.88 !important;
+}
+d2l-card {
+    background: var(--darkreader-neutral-background) !important;
+    border-color: var(--darkreader-border--d2l-color-gypsum) !important;
+}
+d2l-dropdown-content > div,
+d2l-menu-item {
+    background-color: var(--darkreader-neutral-background) !important;
+    border-radius: 10px !important;
+}
+d2l-empty-state-simple {
+    border-color: var(--darkreader-bg--d2l-color-gypsum) !important;
+}
+.d2l-button-filter > ul > li > a.vui-button {
+    border-color: var(--darkreader-border--d2l-color-mica) !important;
+}
+.d2l-label-text:has(.d2l-button-subtle-content):hover,
+.d2l-label-text:has(.d2l-button-subtle-content):focus,
+.d2l-label-text:has(.d2l-button-subtle-content):active {
+    background-color: var(--darkreader-bg--d2l-color-gypsum) !important;
+}
+.d2l-navigation-centerer {
+    color: inherit !important;
+}
+.d2l-tabs-layout {
+    border-color: var(--darkreader-border--d2l-color-gypsum) !important;
+}
+.d2l-input,
+.d2l-calendar-date,
+.d2l-htmleditor-container {
+    background-color: var(--darkreader-neutral-background) !important;
+}
+.d2l-collapsible-panel {
+    border: 1px solid var(--darkreader-border--d2l-color-mica) !important;
+    border-radius: 0.4rem !important;
+}
+.d2l-collapsible-panel-divider {
+    border-bottom: 1px solid var(--darkreader-border--d2l-color-mica) !important;
+}
+.d2l-w2d-flex {
+    border-bottom: 2px solid var(--darkreader-border--d2l-color-mica) !important;
+}
+.d2l-collapsible-panel scrolled,
+.d2l-collapsible-panel-header,
+.d2l-w2d-collection-fixed {
+    background-color: var(--darkreader-neutral-background) !important;
+}
+.d2l-loading-spinner-bg {
+    fill: var(--darkreader-bg--d2l-color-gypsum) !important;
+}
+.d2l-loading-spinner-bg-stroke {
+    stroke: var(--darkreader-border--d2l-color-mica) !important;
+}
+.d2l-loading-spinner-wrapper svg path,
+.d2l-loading-spinner-wrapper svg circle {
+    fill: var(--darkreader-neutral-background) !important;
+}
+.d2l-twopanelselector-side.d2l-twopanelselector-side-sep {
+    background: var(--darkreader-bg--d2l-color-mica) !important;
+}
+.d2l-le-TreeAccordionItem-anchor::before {
+    background: var(--darkreader-bg--d2l-color-corundum) !important;
+}
+embed[type="application/pdf"][src="about:blank"] { filter: invert(100%) contrast(90%); }</style>
+<script src="./Home Page - My Hack Box_files/jquery-migrate.min.js.download" id="jquery-migrate-js"></script>
+<link rel="https://api.w.org/" href="https://myhackbox.com/wp-json/"><link rel="alternate" title="JSON" type="application/json" href="https://myhackbox.com/wp-json/wp/v2/pages/2485"><link rel="EditURI" type="application/rsd+xml" title="RSD" href="https://myhackbox.com/xmlrpc.php?rsd">
+<meta name="generator" content="WordPress 6.9.4">
+<link rel="shortlink" href="https://myhackbox.com/">
+<link rel="icon" href="https://myhackbox.com/wp-content/uploads/2026/03/Logo-150x150.webp" sizes="32x32">
+<link rel="icon" href="https://myhackbox.com/wp-content/uploads/2026/03/Logo-300x300.webp" sizes="192x192">
+<link rel="apple-touch-icon" href="https://myhackbox.com/wp-content/uploads/2026/03/Logo-300x300.webp">
+<meta name="msapplication-TileImage" content="https://myhackbox.com/wp-content/uploads/2026/03/Logo-300x300.webp">
+<style id="core-block-supports-inline-css">
+.wp-elements-ef081c480e18a4a37302622f230de490 a:where(:not(.wp-element-button)){color:var(--wp--preset--color--background);}
+/*# sourceURL=core-block-supports-inline-css */
+</style><style class="darkreader darkreader--sync" media="screen"></style>
+
+<script src="./Home Page - My Hack Box_files/wp-emoji-release.min.js.download" defer=""></script></head>
+
+<body class="home wp-singular page-template-default page page-id-2485 logged-in admin-bar wp-custom-logo wp-embed-responsive wp-theme-generatepress wp-child-theme-gp-marketer-pro post-image-aligned-center slideout-enabled slideout-mobile sticky-menu-no-transition right-sidebar nav-below-header separate-containers header-aligned-left dropdown-hover customize-support offside-js--init using-mouse" itemtype="https://schema.org/WebPage" itemscope="">
+	<script>
+		(function() {
+			var request, b = document.body, c = 'className', cs = 'customize-support', rcs = new RegExp('(^|\\s+)(no-)?'+cs+'(\\s+|$)');
+
+				request = true;
+	
+			b[c] = b[c].replace( rcs, ' ' );
+			// The customizer requires postMessage and CORS (if the site is cross domain).
+			b[c] += ( window.postMessage && request ? ' ' : ' no-' ) + cs;
+		}());
+	
+//# sourceURL=wp_customize_support_script
+</script>
+		<div id="wpadminbar" class="nojq">
+						<div class="quicklinks" id="wp-toolbar" role="navigation" aria-label="Toolbar">
+				<ul role="menu" id="wp-admin-bar-root-default" class="ab-top-menu"><li role="group" id="wp-admin-bar-wp-logo" class="menupop"><a class="ab-item" role="menuitem" aria-expanded="false" href="https://myhackbox.com/wp-admin/about.php"><span class="ab-icon" aria-hidden="true"></span><span class="screen-reader-text">About WordPress</span></a><div class="ab-sub-wrapper"><ul role="menu" aria-label="About WordPress" id="wp-admin-bar-wp-logo-default" class="ab-submenu"><li role="group" id="wp-admin-bar-about"><a class="ab-item" role="menuitem" href="https://myhackbox.com/wp-admin/about.php">About WordPress</a></li><li role="group" id="wp-admin-bar-contribute"><a class="ab-item" role="menuitem" href="https://myhackbox.com/wp-admin/contribute.php">Get Involved</a></li></ul><ul role="menu" aria-label="About WordPress" id="wp-admin-bar-wp-logo-external" class="ab-sub-secondary ab-submenu"><li role="group" id="wp-admin-bar-wporg"><a class="ab-item" role="menuitem" href="https://wordpress.org/">WordPress.org</a></li><li role="group" id="wp-admin-bar-documentation"><a class="ab-item" role="menuitem" href="https://wordpress.org/documentation/">Documentation</a></li><li role="group" id="wp-admin-bar-learn"><a class="ab-item" role="menuitem" href="https://learn.wordpress.org/">Learn WordPress</a></li><li role="group" id="wp-admin-bar-support-forums"><a class="ab-item" role="menuitem" href="https://wordpress.org/support/forums/">Support</a></li><li role="group" id="wp-admin-bar-feedback"><a class="ab-item" role="menuitem" href="https://wordpress.org/support/forum/requests-and-feedback">Feedback</a></li></ul></div></li><li role="group" id="wp-admin-bar-site-name" class="menupop"><a class="ab-item" role="menuitem" aria-expanded="false" href="https://myhackbox.com/wp-admin/">My Hack Box</a><div class="ab-sub-wrapper"><ul role="menu" aria-label="My Hack Box" id="wp-admin-bar-site-name-default" class="ab-submenu"><li role="group" id="wp-admin-bar-dashboard"><a class="ab-item" role="menuitem" href="https://myhackbox.com/wp-admin/">Dashboard</a></li><li role="group" id="wp-admin-bar-plugins"><a class="ab-item" role="menuitem" href="https://myhackbox.com/wp-admin/plugins.php">Plugins</a></li></ul><ul role="menu" aria-label="My Hack Box" id="wp-admin-bar-appearance" class="ab-submenu"><li role="group" id="wp-admin-bar-themes"><a class="ab-item" role="menuitem" href="https://myhackbox.com/wp-admin/themes.php">Themes</a></li><li role="group" id="wp-admin-bar-widgets"><a class="ab-item" role="menuitem" href="https://myhackbox.com/wp-admin/widgets.php">Widgets</a></li><li role="group" id="wp-admin-bar-menus"><a class="ab-item" role="menuitem" href="https://myhackbox.com/wp-admin/nav-menus.php">Menus</a></li></ul></div></li><li role="group" id="wp-admin-bar-customize" class="hide-if-no-customize"><a class="ab-item" role="menuitem" href="https://myhackbox.com/wp-admin/customize.php?url=https%3A%2F%2Fmyhackbox.com%2F">Customize</a></li><li role="group" id="wp-admin-bar-new-content" class="menupop"><a class="ab-item" role="menuitem" aria-expanded="false" href="https://myhackbox.com/wp-admin/post-new.php"><span class="ab-icon" aria-hidden="true"></span><span class="ab-label">New</span></a><div class="ab-sub-wrapper"><ul role="menu" aria-label="New" id="wp-admin-bar-new-content-default" class="ab-submenu"><li role="group" id="wp-admin-bar-new-post"><a class="ab-item" role="menuitem" href="https://myhackbox.com/wp-admin/post-new.php">Post</a></li><li role="group" id="wp-admin-bar-new-media"><a class="ab-item" role="menuitem" href="https://myhackbox.com/wp-admin/media-new.php">Media</a></li><li role="group" id="wp-admin-bar-new-page"><a class="ab-item" role="menuitem" href="https://myhackbox.com/wp-admin/post-new.php?post_type=page">Page</a></li><li role="group" id="wp-admin-bar-new-user"><a class="ab-item" role="menuitem" href="https://myhackbox.com/wp-admin/user-new.php">User</a></li></ul></div></li><li role="group" id="wp-admin-bar-edit"><a class="ab-item" role="menuitem" href="https://myhackbox.com/wp-admin/post.php?post=2485&amp;action=edit">Edit Page</a></li><li role="group" id="wp-admin-bar-litespeed-menu" class="menupop litespeed-top-toolbar"><a class="ab-item" tabindex="0" role="menuitem" aria-expanded="false" href="https://myhackbox.com/wp-admin/admin.php?page=litespeed"><span class="ab-icon"></span></a><div class="ab-sub-wrapper"><ul role="menu" id="wp-admin-bar-litespeed-menu-default" class="ab-submenu"><li role="group" id="wp-admin-bar-litespeed-purge-single"><a class="ab-item" tabindex="0" role="menuitem" href="https://myhackbox.com/wp-admin/admin.php?LSCWP_CTRL=purge&amp;LSCWP_NONCE=519c270c83&amp;litespeed_type=purge_front">Purge this page - LSCache</a></li><li role="group" id="wp-admin-bar-litespeed-purge-single-ucss"><a class="ab-item" tabindex="0" role="menuitem" href="https://myhackbox.com/wp-admin/admin.php?LSCWP_CTRL=purge&amp;LSCWP_NONCE=519c270c83&amp;litespeed_type=purge_ucss">Purge this page - UCSS</a></li><li role="group" id="wp-admin-bar-litespeed-single-action" class="menupop"><div class="ab-item ab-empty-item" tabindex="0" role="menuitem" aria-expanded="false"><span class="wp-admin-bar-arrow" aria-hidden="true"></span>Mark this page as </div><div class="ab-sub-wrapper"><ul role="menu" id="wp-admin-bar-litespeed-single-action-default" class="ab-submenu"><li role="group" id="wp-admin-bar-litespeed-single-forced_cache"><a class="ab-item" role="menuitem" href="https://myhackbox.com/wp-admin/admin.php?LSCWP_CTRL=conf&amp;LSCWP_NONCE=4148f7f7f5&amp;litespeed_type=set&amp;set%5Bcache-force_uri%5D%5B%5D=%2F%24&amp;redirect=%2F">Forced cacheable</a></li><li role="group" id="wp-admin-bar-litespeed-single-noncache"><a class="ab-item" role="menuitem" href="https://myhackbox.com/wp-admin/admin.php?LSCWP_CTRL=conf&amp;LSCWP_NONCE=4148f7f7f5&amp;litespeed_type=set&amp;set%5Bcache-exc%5D%5B%5D=%2F%24&amp;redirect=%2F">Non cacheable</a></li><li role="group" id="wp-admin-bar-litespeed-single-private"><a class="ab-item" role="menuitem" href="https://myhackbox.com/wp-admin/admin.php?LSCWP_CTRL=conf&amp;LSCWP_NONCE=4148f7f7f5&amp;litespeed_type=set&amp;set%5Bcache-priv_uri%5D%5B%5D=%2F%24&amp;redirect=%2F">Private cache</a></li><li role="group" id="wp-admin-bar-litespeed-single-nonoptimize"><a class="ab-item" role="menuitem" href="https://myhackbox.com/wp-admin/admin.php?LSCWP_CTRL=conf&amp;LSCWP_NONCE=4148f7f7f5&amp;litespeed_type=set&amp;set%5Boptm-exc%5D%5B%5D=%2F%24&amp;redirect=%2F">No optimization</a></li><li role="group" id="wp-admin-bar-litespeed-single-more"><a class="ab-item" role="menuitem" href="https://myhackbox.com/wp-admin/admin.php?page=litespeed-cache">More settings</a></li></ul></div></li><li role="group" id="wp-admin-bar-litespeed-purge-all"><a class="ab-item" tabindex="0" role="menuitem" href="https://myhackbox.com/wp-admin/admin.php?LSCWP_CTRL=purge&amp;LSCWP_NONCE=519c270c83&amp;litespeed_type=purge_all&amp;_litespeed_ori=1">Purge All</a></li><li role="group" id="wp-admin-bar-litespeed-purge-all-lscache"><a class="ab-item" tabindex="0" role="menuitem" href="https://myhackbox.com/wp-admin/admin.php?LSCWP_CTRL=purge&amp;LSCWP_NONCE=519c270c83&amp;litespeed_type=purge_all_lscache&amp;_litespeed_ori=1">Purge All - LSCache</a></li><li role="group" id="wp-admin-bar-litespeed-purge-cssjs"><a class="ab-item" tabindex="0" role="menuitem" href="https://myhackbox.com/wp-admin/admin.php?LSCWP_CTRL=purge&amp;LSCWP_NONCE=519c270c83&amp;litespeed_type=purge_all_cssjs&amp;_litespeed_ori=1">Purge All - CSS/JS Cache</a></li><li role="group" id="wp-admin-bar-litespeed-purge-opcache"><a class="ab-item" tabindex="0" role="menuitem" href="https://myhackbox.com/wp-admin/admin.php?LSCWP_CTRL=purge&amp;LSCWP_NONCE=519c270c83&amp;litespeed_type=purge_all_opcache&amp;_litespeed_ori=1">Purge All - Opcode Cache</a></li><li role="group" id="wp-admin-bar-litespeed-purge-ucss"><a class="ab-item" role="menuitem" href="https://myhackbox.com/wp-admin/admin.php?LSCWP_CTRL=purge&amp;LSCWP_NONCE=519c270c83&amp;litespeed_type=purge_all_ucss&amp;_litespeed_ori=1">Purge All - UCSS</a></li><li role="group" id="wp-admin-bar-litespeed-purge-vpi"><a class="ab-item" tabindex="0" role="menuitem" href="https://myhackbox.com/wp-admin/admin.php?LSCWP_CTRL=purge&amp;LSCWP_NONCE=519c270c83&amp;litespeed_type=purge_all_vpi&amp;_litespeed_ori=1">Purge All - VPI</a></li><li role="group" id="wp-admin-bar-litespeed-purge-avatar"><a class="ab-item" tabindex="0" role="menuitem" href="https://myhackbox.com/wp-admin/admin.php?LSCWP_CTRL=purge&amp;LSCWP_NONCE=519c270c83&amp;litespeed_type=purge_all_avatar&amp;_litespeed_ori=1">Purge All - Gravatar Cache</a></li></ul></div></li><li role="group" id="wp-admin-bar-gp_elements-menu" class="menupop"><a class="ab-item" role="menuitem" aria-expanded="false" href="https://myhackbox.com/wp-admin/edit.php?post_type=gp_elements">Elements (3)</a><div class="ab-sub-wrapper"><ul role="menu" id="wp-admin-bar-gp_elements-menu-default" class="ab-submenu"><li role="group" id="wp-admin-bar-element-2021"><a class="ab-item" role="menuitem" href="https://myhackbox.com/wp-admin/post.php?post=2021&amp;action=edit">Right Sidebar (Right Sidebar)</a></li><li role="group" id="wp-admin-bar-element-2357"><a class="ab-item" role="menuitem" href="https://myhackbox.com/wp-admin/post.php?post=2357&amp;action=edit">Footer Widget (Site Footer)</a></li><li role="group" id="wp-admin-bar-element-2406"><a class="ab-item" role="menuitem" href="https://myhackbox.com/wp-admin/post.php?post=2406&amp;action=edit">Mobile Menu Logo (Hook)</a></li></ul></div></li><li role="group" id="wp-admin-bar-rank-math" class="menupop"><a class="ab-item" role="menuitem" aria-expanded="false" href="https://myhackbox.com/wp-admin/admin.php?page=rank-math" title="Rank Math Dashboard"><span class="rank-math-icon"><svg viewBox="0 0 462.03 462.03" xmlns="http://www.w3.org/2000/svg" width="20"><g><path d="m462 234.84-76.17 3.43 13.43 21-127 81.18-126-52.93-146.26 60.97 10.14 24.34 136.1-56.71 128.57 54 138.69-88.61 13.43 21z"></path><path d="m54.1 312.78 92.18-38.41 4.49 1.89v-54.58h-96.67zm210.9-223.57v235.05l7.26 3 89.43-57.05v-181zm-105.44 190.79 96.67 40.62v-165.19h-96.67z"></path></g></svg></span><span class="rank-math-text">Rank Math SEO</span></a><div class="ab-sub-wrapper"><ul role="menu" id="wp-admin-bar-rank-math-default" class="ab-submenu"><li role="group" id="wp-admin-bar-rank-math-dashboard"><a class="ab-item" role="menuitem" href="https://myhackbox.com/wp-admin/admin.php?page=rank-math" title="Dashboard">Dashboard</a></li><li role="group" id="wp-admin-bar-rank-math-analytics"><a class="ab-item" role="menuitem" href="https://myhackbox.com/wp-admin/admin.php?page=rank-math-analytics" title="Review analytics and sitemaps">Analytics<span class="rm-menu-new update-plugins" style="background: rgb(237, 94, 94); margin-left: 5px; min-width: 10px; height: 10px; margin-bottom: -1px; display: inline-block; border-radius: 5px; --darkreader-inline-bgimage: initial; --darkreader-inline-bgcolor: var(--darkreader-background-ed5e5e, #8e1010);" data-darkreader-inline-bgimage="" data-darkreader-inline-bgcolor=""><span class="plugin-count"></span></span></a></li><li role="group" id="wp-admin-bar-rank-math-home"><a class="ab-item" role="menuitem" href="https://myhackbox.com/wp-admin/admin.php?page=rank-math-options-titles&amp;view=homepage" title="Edit Homepage SEO Settings">Homepage SEO</a></li><li role="group" id="wp-admin-bar-rank-math-content-ai-page" class="menupop"><a class="ab-item" role="menuitem" aria-expanded="false" href="https://myhackbox.com/wp-admin/admin.php?page=rank-math-content-ai-page"><span class="wp-admin-bar-arrow" aria-hidden="true"></span>Content AI</a><div class="ab-sub-wrapper"><ul role="menu" id="wp-admin-bar-rank-math-content-ai-page-default" class="ab-submenu"><li role="group" id="wp-admin-bar-rank-math-content-ai-tools"><a class="ab-item" role="menuitem" href="https://myhackbox.com/wp-admin/admin.php?page=rank-math-content-ai-page#ai-tools" title="Content AI Tools">AI Tools</a></li><li role="group" id="wp-admin-bar-rank-math-content-ai-editor"><a class="ab-item" role="menuitem" href="https://myhackbox.com/wp-admin/admin.php?page=rank-math-content-ai-page#content-editor" title="Content AI Editor">Content Editor</a></li><li role="group" id="wp-admin-bar-rank-math-content-ai-chat"><a class="ab-item" role="menuitem" href="https://myhackbox.com/wp-admin/admin.php?page=rank-math-content-ai-page#chat" title="Content AI Chat">Chat</a></li><li role="group" id="wp-admin-bar-rank-math-content-ai-history"><a class="ab-item" role="menuitem" href="https://myhackbox.com/wp-admin/admin.php?page=rank-math-content-ai-page#history" title="Content AI History">History</a></li></ul></div></li><li role="group" id="wp-admin-bar-rank-math-404-monitor"><a class="ab-item" role="menuitem" href="https://myhackbox.com/wp-admin/admin.php?page=rank-math-404-monitor" title="Review 404 errors on your site">404 Monitor</a></li><li role="group" id="wp-admin-bar-rank-math-redirections" class="menupop"><a class="ab-item" role="menuitem" aria-expanded="false" href="https://myhackbox.com/wp-admin/admin.php?page=rank-math-redirections" title="Create and edit redirections"><span class="wp-admin-bar-arrow" aria-hidden="true"></span>Redirections</a><div class="ab-sub-wrapper"><ul role="menu" id="wp-admin-bar-rank-math-redirections-default" class="ab-submenu"><li role="group" id="wp-admin-bar-rank-math-redirections-edit"><a class="ab-item" role="menuitem" href="https://myhackbox.com/wp-admin/admin.php?page=rank-math-redirections" title="Create and edit redirections">Manage Redirections</a></li><li role="group" id="wp-admin-bar-rank-math-redirections-settings"><a class="ab-item" role="menuitem" href="https://myhackbox.com/wp-admin/admin.php?page=rank-math-options-general&amp;view=redirections" title="Redirection Settings">Redirection Settings</a></li><li role="group" id="wp-admin-bar-rank-math-redirections-redirect-me"><a class="ab-item" role="menuitem" href="https://myhackbox.com/wp-admin/admin.php?page=rank-math-redirections&amp;url" title="Redirect the current URL">» Redirect this page</a></li></ul></div></li><li role="group" id="wp-admin-bar-rank-math-mark-me" class="menupop"><a class="ab-item" role="menuitem" aria-expanded="false" href="https://myhackbox.com/#"><span class="wp-admin-bar-arrow" aria-hidden="true"></span>Mark this page</a><div class="ab-sub-wrapper"><ul role="menu" id="wp-admin-bar-rank-math-mark-me-default" class="ab-submenu"><li role="group" id="wp-admin-bar-rank-math-pillar-content" class="mark-page-as"><a class="ab-item" role="menuitem" href="https://myhackbox.com/#pillar_content">As Pillar Content</a></li><li role="group" id="wp-admin-bar-rank-math-no-index" class="mark-page-as"><a class="ab-item" role="menuitem" href="https://myhackbox.com/#noindex">As NoIndex</a></li><li role="group" id="wp-admin-bar-rank-math-no-follow" class="mark-page-as"><a class="ab-item" role="menuitem" href="https://myhackbox.com/#nofollow">As NoFollow</a></li></ul></div></li><li role="group" id="wp-admin-bar-rank-math-third-party" class="menupop"><a class="ab-item" role="menuitem" aria-expanded="false" href="https://myhackbox.com/#"><span class="wp-admin-bar-arrow" aria-hidden="true"></span>External Tools</a><div class="ab-sub-wrapper"><ul role="menu" id="wp-admin-bar-rank-math-third-party-default" class="ab-submenu"><li role="group" id="wp-admin-bar-rank-math-google-pagespeed"><a class="ab-item" role="menuitem" href="https://developers.google.com/speed/pagespeed/insights/?url=https%3A%2F%2Fmyhackbox.com%2F" target="_blank" title="Google PageSpeed Insights">Google PageSpeed</a></li><li role="group" id="wp-admin-bar-rank-math-google-richresults-mobile"><a class="ab-item" role="menuitem" href="https://search.google.com/test/rich-results?url=https%3A%2F%2Fmyhackbox.com%2F&amp;user_agent=1" target="_blank" title="Google Rich Results Test - Googlebot Smartphone">Google Rich Results (Mobile)</a></li><li role="group" id="wp-admin-bar-rank-math-google-richresults-desktop"><a class="ab-item" role="menuitem" href="https://search.google.com/test/rich-results?url=https%3A%2F%2Fmyhackbox.com%2F&amp;user_agent=2" target="_blank" title="Google Rich Results Test - Googlebot Desktop">Google Rich Results (Desktop)</a></li><li role="group" id="wp-admin-bar-rank-math-fb-debugger"><a class="ab-item" role="menuitem" href="https://developers.facebook.com/tools/debug/sharing/?q=https%3A%2F%2Fmyhackbox.com%2F" target="_blank" title="Facebook Sharing Debugger">Facebook Debugger</a></li></ul></div></li></ul></div></li><li role="group" id="wp-admin-bar-gb_overlays-menu"><a class="ab-item" role="menuitem" href="https://myhackbox.com/wp-admin/edit.php?post_type=gblocks_overlay">Overlay Panels</a></li></ul><ul role="menu" id="wp-admin-bar-top-secondary" class="ab-top-secondary ab-top-menu"><li role="group" id="wp-admin-bar-my-account" class="menupop with-avatar"><a class="ab-item" role="menuitem" aria-expanded="false" href="https://myhackbox.com/wp-admin/profile.php">Howdy, <span class="display-name">blackwolf</span><img alt="" src="./Home Page - My Hack Box_files/1598cf3235575752504478d825622661.jpg" srcset="https://myhackbox.com/wp-content/litespeed/avatar/430aa485d6778687049657b7b68809ca.jpg?ver=1774722244 2x" class="avatar avatar-26 photo" height="26" width="26" decoding="async"></a><div class="ab-sub-wrapper"><ul role="menu" aria-label="Howdy, blackwolf" id="wp-admin-bar-user-actions" class="ab-submenu"><li role="group" id="wp-admin-bar-user-info"><a class="ab-item" role="menuitem" href="https://myhackbox.com/wp-admin/profile.php"><img alt="" src="./Home Page - My Hack Box_files/af1ada58bb28413833ce05f7adcf87d4.jpg" srcset="https://myhackbox.com/wp-content/litespeed/avatar/42512dd24de93c8daaa3a192892748dd.jpg?ver=1774722243 2x" class="avatar avatar-64 photo" height="64" width="64" decoding="async"><span class="display-name">blackwolf</span><span class="display-name edit-profile">Edit Profile</span></a></li><li role="group" id="wp-admin-bar-logout"><a class="ab-item" role="menuitem" href="https://myhackbox.com/wp-login.php?action=logout&amp;_wpnonce=f924ea7a95">Log Out</a></li></ul></div></li><li role="group" id="wp-admin-bar-search" class="admin-bar-search"><div class="ab-item ab-empty-item" tabindex="-1" role="menuitem"><form action="https://myhackbox.com/" method="get" id="adminbarsearch"><input class="adminbar-input" name="s" id="adminbar-search" type="text" value="" maxlength="150"><label for="adminbar-search" class="screen-reader-text">Search</label><input type="submit" class="adminbar-button" value="Search"></form></div></li></ul>			</div>
+		</div>
+
+		<a class="screen-reader-text skip-link" href="https://myhackbox.com/#content" title="Skip to content">Skip to content</a>		<nav class="has-branding main-navigation nav-align-right has-menu-bar-items sub-menu-right" id="site-navigation" aria-label="Primary" itemtype="https://schema.org/SiteNavigationElement" itemscope="">
+			<div class="inside-navigation grid-container">
+				<div class="navigation-branding"><div class="site-logo">
+						<a href="https://myhackbox.com/" title="My Hack Box" rel="home">
+							<img class="header-image is-logo-image" alt="My Hack Box" src="./Home Page - My Hack Box_files/cropped-Logo.webp" title="My Hack Box" width="500" height="92">
+						</a>
+					</div></div>				<button class="menu-toggle" aria-controls="generate-slideout-menu" aria-expanded="false">
+                    <span class="custom-menu-icon">
+                        <svg fill="none" viewBox="0 0 24 24" width="1.6em" height="1.6em">
+                            <path d="M22 18.0048C22 18.5544 21.5544 19 21.0048 19H12.9952C12.4456 19 12 18.5544 12 18.0048C12 17.4552 12.4456 17.0096 12.9952 17.0096H21.0048C21.5544 17.0096 22 17.4552 22 18.0048Z" fill="currentColor"></path>
+                            <path d="M22 12.0002C22 12.5499 21.5544 12.9954 21.0048 12.9954H2.99519C2.44556 12.9954 2 12.5499 2 12.0002C2 11.4506 2.44556 11.0051 2.99519 11.0051H21.0048C21.5544 11.0051 22 11.4506 22 12.0002Z" fill="currentColor"></path>
+                            <path d="M21.0048 6.99039C21.5544 6.99039 22 6.54482 22 5.99519C22 5.44556 21.5544 5 21.0048 5H8.99519C8.44556 5 8 5.44556 8 5.99519C8 6.54482 8.44556 6.99039 8.99519 6.99039H21.0048Z" fill="currentColor"></path>
+                        </svg>
+                    </span>
+                
+					<span class="gp-icon icon-menu-bars"><svg viewBox="0 0 512 512" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="1em" height="1em"><path d="M0 96c0-13.255 10.745-24 24-24h464c13.255 0 24 10.745 24 24s-10.745 24-24 24H24c-13.255 0-24-10.745-24-24zm0 160c0-13.255 10.745-24 24-24h464c13.255 0 24 10.745 24 24s-10.745 24-24 24H24c-13.255 0-24-10.745-24-24zm0 160c0-13.255 10.745-24 24-24h464c13.255 0 24 10.745 24 24s-10.745 24-24 24H24c-13.255 0-24-10.745-24-24z"></path></svg><svg viewBox="0 0 512 512" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="1em" height="1em"><path d="M71.029 71.029c9.373-9.372 24.569-9.372 33.942 0L256 222.059l151.029-151.03c9.373-9.372 24.569-9.372 33.942 0 9.372 9.373 9.372 24.569 0 33.942L289.941 256l151.03 151.029c9.372 9.373 9.372 24.569 0 33.942-9.373 9.372-24.569 9.372-33.942 0L256 289.941l-151.029 151.03c-9.373 9.372-24.569 9.372-33.942 0-9.372-9.373-9.372-24.569 0-33.942L222.059 256 71.029 104.971c-9.372-9.373-9.372-24.569 0-33.942z"></path></svg></span><span class="screen-reader-text">Menu</span>				</button>
+				<div class="menu-bar-items">	<span class="menu-bar-item">
+		<a href="https://myhackbox.com/#" role="button" aria-label="Open search" aria-haspopup="dialog" aria-controls="gp-search" data-gpmodal-trigger="gp-search"><span class="gp-icon icon-search"><svg viewBox="0 0 512 512" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="1em" height="1em"><path fill-rule="evenodd" clip-rule="evenodd" d="M208 48c-88.366 0-160 71.634-160 160s71.634 160 160 160 160-71.634 160-160S296.366 48 208 48zM0 208C0 93.125 93.125 0 208 0s208 93.125 208 208c0 48.741-16.765 93.566-44.843 129.024l133.826 134.018c9.366 9.379 9.355 24.575-.025 33.941-9.379 9.366-24.575 9.355-33.941-.025L337.238 370.987C301.747 399.167 256.839 416 208 416 93.125 416 0 322.875 0 208z"></path></svg><svg viewBox="0 0 512 512" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="1em" height="1em"><path d="M71.029 71.029c9.373-9.372 24.569-9.372 33.942 0L256 222.059l151.029-151.03c9.373-9.372 24.569-9.372 33.942 0 9.372 9.373 9.372 24.569 0 33.942L289.941 256l151.03 151.029c9.372 9.373 9.372 24.569 0 33.942-9.373 9.372-24.569 9.372-33.942 0L256 289.941l-151.029 151.03c-9.373 9.372-24.569 9.372-33.942 0-9.372-9.373-9.372-24.569 0-33.942L222.059 256 71.029 104.971c-9.372-9.373-9.372-24.569 0-33.942z"></path></svg></span></a>
+	</span>
+	</div>			</div>
+		</nav>
+		
+	<div class="site grid-container container hfeed" id="page">
+				<div class="site-content" id="content">
+			
+	<div class="content-area" id="primary">
+		<main class="site-main" id="main">
+			
+<article id="post-2485" class="post-2485 page type-page status-publish" itemtype="https://schema.org/CreativeWork" itemscope="">
+	<div class="inside-article">
+		
+		<div class="entry-content" itemprop="text">
+			
+<div>
+<div class="gb-element-62742b79">
+<div><div class="gb-looper-aab53798">
+<div class="gb-loop-item gb-loop-item-d04a7ee6 post-2546 post type-post status-publish format-standard has-post-thumbnail hentry category-rats tag-cybersecurity-awareness tag-malware-analysis tag-remote-access-trojan tag-windows-rat tag-windows-security tag-xworm-v-3-0">
+<div class="gb-element-9e579fea">
+<a href="https://myhackbox.com/xworm-v-3-0-cracked/"><img fetchpriority="high" decoding="async" width="813" height="609" alt="XWORM V 3.0 Cracked" data-media-id="2547" class="gb-media-cca79337" src="./Home Page - My Hack Box_files/2.webp" srcset="https://myhackbox.com/wp-content/uploads/2026/03/2.webp 813w, https://myhackbox.com/wp-content/uploads/2026/03/2-300x225.webp 300w, https://myhackbox.com/wp-content/uploads/2026/03/2-768x575.webp 768w" sizes="(max-width: 813px) 100vw, 813px"></a>
+</div>
+
+
+
+<div class="gb-element-f6923a2e">
+<div class="gb-text-4c515335"><span class="gb-shape"><svg aria-hidden="true" role="img" height="1em" width="1em" viewBox="0 0 320 512" xmlns="http://www.w3.org/2000/svg"><path fill="currentColor" d="M296 160H180.6l42.6-129.8C227.2 15 215.7 0 200 0H56C44 0 33.8 8.9 32.2 20.8l-32 240C-1.7 275.2 9.5 288 24 288h118.7L96.6 482.5c-3.6 15.2 8 29.5 23.3 29.5 8.4 0 16.4-4.4 20.8-12l176-304c9.3-15.9-2.2-36-20.7-36z"></path></svg></span><span class="gb-text"><a href="https://myhackbox.com/category/rats/" rel="tag">RATs</a></span></div>
+
+
+
+<h3 class="gb-text gb-text-b63f2aa3"><a href="https://myhackbox.com/xworm-v-3-0-cracked/">XWORM V 3.0 Cracked</a></h3>
+
+
+
+<p class="gb-text gb-text-3a080271"><img draggable="false" role="img" class="emoji" alt="🧠" src="./Home Page - My Hack Box_files/1f9e0.svg"> Introduction <img draggable="false" role="img" class="emoji" alt="🧩" src="./Home Page - My Hack Box_files/1f9e9.svg"> XWORM V 3.0 is commonly discussed in cybersecurity communities as a Windows-based Remote Access Threat (RAT). When referred to as “cracked,”…</p>
+
+
+
+<div class="gb-element-9d058791">
+<div class="gb-text-91cd2b56"><span class="gb-text"><a href="https://myhackbox.com/author/blackwolf/">blackwolf</a></span><span class="gb-shape"><svg viewBox="0 0 16 16" class="bi bi-patch-check-fill" fill="currentColor" height="16" width="16" xmlns="http://www.w3.org/2000/svg">   <path d="M10.067.87a2.89 2.89 0 0 0-4.134 0l-.622.638-.89-.011a2.89 2.89 0 0 0-2.924 2.924l.01.89-.636.622a2.89 2.89 0 0 0 0 4.134l.637.622-.011.89a2.89 2.89 0 0 0 2.924 2.924l.89-.01.622.636a2.89 2.89 0 0 0 4.134 0l.622-.637.89.011a2.89 2.89 0 0 0 2.924-2.924l-.01-.89.636-.622a2.89 2.89 0 0 0 0-4.134l-.637-.622.011-.89a2.89 2.89 0 0 0-2.924-2.924l-.89.01zm.287 5.984-3 3a.5.5 0 0 1-.708 0l-1.5-1.5a.5.5 0 1 1 .708-.708L7 8.793l2.646-2.647a.5.5 0 0 1 .708.708"></path> </svg></span></div>
+
+
+
+<div class="gb-text gb-text-2dff696a">|</div>
+
+
+
+<div class="gb-text gb-text-0bfdf147">Published On: March 30, 2026</div>
+</div>
+</div>
+</div>
+
+<div class="gb-loop-item gb-loop-item-d04a7ee6 post-2542 post type-post status-publish format-standard has-post-thumbnail hentry category-rats tag-android-rat tag-android-rat-spynote-malware-mobile-security-android-threats-cybersecurity-awareness-mobile-malware tag-cybersecurity-awareness tag-mobile-malware tag-mobile-security tag-spynote-malware">
+<div class="gb-element-9e579fea">
+<a href="https://myhackbox.com/spynote-x-pro/"><img decoding="async" width="809" height="361" alt="SpyNote" data-media-id="2544" class="gb-media-cca79337" src="./Home Page - My Hack Box_files/Screenshot-2026-03-30-110446-1.webp" srcset="https://myhackbox.com/wp-content/uploads/2026/03/Screenshot-2026-03-30-110446-1.webp 809w, https://myhackbox.com/wp-content/uploads/2026/03/Screenshot-2026-03-30-110446-1-300x134.webp 300w, https://myhackbox.com/wp-content/uploads/2026/03/Screenshot-2026-03-30-110446-1-768x343.webp 768w" sizes="(max-width: 809px) 100vw, 809px"></a>
+</div>
+
+
+
+<div class="gb-element-f6923a2e">
+<div class="gb-text-4c515335"><span class="gb-shape"><svg aria-hidden="true" role="img" height="1em" width="1em" viewBox="0 0 320 512" xmlns="http://www.w3.org/2000/svg"><path fill="currentColor" d="M296 160H180.6l42.6-129.8C227.2 15 215.7 0 200 0H56C44 0 33.8 8.9 32.2 20.8l-32 240C-1.7 275.2 9.5 288 24 288h118.7L96.6 482.5c-3.6 15.2 8 29.5 23.3 29.5 8.4 0 16.4-4.4 20.8-12l176-304c9.3-15.9-2.2-36-20.7-36z"></path></svg></span><span class="gb-text"><a href="https://myhackbox.com/category/rats/" rel="tag">RATs</a></span></div>
+
+
+
+<h3 class="gb-text gb-text-b63f2aa3"><a href="https://myhackbox.com/spynote-x-pro/">SpyNote X Pro v7.2.0.0 Cracked – Android RAT Awareness Guide (2026)</a></h3>
+
+
+
+<p class="gb-text gb-text-3a080271"><img draggable="false" role="img" class="emoji" alt="🔍" src="./Home Page - My Hack Box_files/1f50d.svg"> Introduction SpyNote X Pro v7.2.0.0 Cracked is a term widely searched across cybersecurity forums, malware research communities, and threat-intelligence discussions. While the name…</p>
+
+
+
+<div class="gb-element-9d058791">
+<div class="gb-text-91cd2b56"><span class="gb-text"><a href="https://myhackbox.com/author/blackwolf/">blackwolf</a></span><span class="gb-shape"><svg viewBox="0 0 16 16" class="bi bi-patch-check-fill" fill="currentColor" height="16" width="16" xmlns="http://www.w3.org/2000/svg">   <path d="M10.067.87a2.89 2.89 0 0 0-4.134 0l-.622.638-.89-.011a2.89 2.89 0 0 0-2.924 2.924l.01.89-.636.622a2.89 2.89 0 0 0 0 4.134l.637.622-.011.89a2.89 2.89 0 0 0 2.924 2.924l.89-.01.622.636a2.89 2.89 0 0 0 4.134 0l.622-.637.89.011a2.89 2.89 0 0 0 2.924-2.924l-.01-.89.636-.622a2.89 2.89 0 0 0 0-4.134l-.637-.622.011-.89a2.89 2.89 0 0 0-2.924-2.924l-.89.01zm.287 5.984-3 3a.5.5 0 0 1-.708 0l-1.5-1.5a.5.5 0 1 1 .708-.708L7 8.793l2.646-2.647a.5.5 0 0 1 .708.708"></path> </svg></span></div>
+
+
+
+<div class="gb-text gb-text-2dff696a">|</div>
+
+
+
+<div class="gb-text gb-text-0bfdf147">Published On: March 30, 2026</div>
+</div>
+</div>
+</div>
+
+<div class="gb-loop-item gb-loop-item-d04a7ee6 post-2533 post type-post status-publish format-standard has-post-thumbnail hentry category-malware tag-malware tag-stealer tag-virusthreat">
+<div class="gb-element-9e579fea">
+<a href="https://myhackbox.com/vare-stealer/"><img decoding="async" width="588" height="486" alt="Vare Stealer" data-media-id="2535" class="gb-media-cca79337" src="./Home Page - My Hack Box_files/Capture.png" srcset="https://myhackbox.com/wp-content/uploads/2026/03/Capture.png 588w, https://myhackbox.com/wp-content/uploads/2026/03/Capture-300x248.png 300w" sizes="(max-width: 588px) 100vw, 588px"></a>
+</div>
+
+
+
+<div class="gb-element-f6923a2e">
+<div class="gb-text-4c515335"><span class="gb-shape"><svg aria-hidden="true" role="img" height="1em" width="1em" viewBox="0 0 320 512" xmlns="http://www.w3.org/2000/svg"><path fill="currentColor" d="M296 160H180.6l42.6-129.8C227.2 15 215.7 0 200 0H56C44 0 33.8 8.9 32.2 20.8l-32 240C-1.7 275.2 9.5 288 24 288h118.7L96.6 482.5c-3.6 15.2 8 29.5 23.3 29.5 8.4 0 16.4-4.4 20.8-12l176-304c9.3-15.9-2.2-36-20.7-36z"></path></svg></span><span class="gb-text"><a href="https://myhackbox.com/category/malware/" rel="tag">Malware</a></span></div>
+
+
+
+<h3 class="gb-text gb-text-b63f2aa3"><a href="https://myhackbox.com/vare-stealer/">Vare Stealer 2026: The Rising Cyber Threat You Must Know About</a></h3>
+
+
+
+<p class="gb-text gb-text-3a080271"><img draggable="false" role="img" class="emoji" alt="🧠" src="./Home Page - My Hack Box_files/1f9e0.svg"> Introduction In 2026, cybersecurity threats have evolved rapidly, and one of the most alarming developments is VareStealer 2026. This sophisticated malware is designed…</p>
+
+
+
+<div class="gb-element-9d058791">
+<div class="gb-text-91cd2b56"><span class="gb-text"><a href="https://myhackbox.com/author/blackwolf/">blackwolf</a></span><span class="gb-shape"><svg viewBox="0 0 16 16" class="bi bi-patch-check-fill" fill="currentColor" height="16" width="16" xmlns="http://www.w3.org/2000/svg">   <path d="M10.067.87a2.89 2.89 0 0 0-4.134 0l-.622.638-.89-.011a2.89 2.89 0 0 0-2.924 2.924l.01.89-.636.622a2.89 2.89 0 0 0 0 4.134l.637.622-.011.89a2.89 2.89 0 0 0 2.924 2.924l.89-.01.622.636a2.89 2.89 0 0 0 4.134 0l.622-.637.89.011a2.89 2.89 0 0 0 2.924-2.924l-.01-.89.636-.622a2.89 2.89 0 0 0 0-4.134l-.637-.622.011-.89a2.89 2.89 0 0 0-2.924-2.924l-.89.01zm.287 5.984-3 3a.5.5 0 0 1-.708 0l-1.5-1.5a.5.5 0 1 1 .708-.708L7 8.793l2.646-2.647a.5.5 0 0 1 .708.708"></path> </svg></span></div>
+
+
+
+<div class="gb-text gb-text-2dff696a">|</div>
+
+
+
+<div class="gb-text gb-text-0bfdf147">Published On: March 30, 2026</div>
+</div>
+</div>
+</div>
+
+<div class="gb-loop-item gb-loop-item-d04a7ee6 post-2536 post type-post status-publish format-standard has-post-thumbnail hentry category-rats">
+<div class="gb-element-9e579fea">
+<a href="https://myhackbox.com/craxs-rat/"><img loading="lazy" decoding="async" width="796" height="454" alt="Craxs RAT" data-media-id="2539" class="gb-media-cca79337" src="./Home Page - My Hack Box_files/Screenshot-2026-03-30-110526-1.webp" srcset="https://myhackbox.com/wp-content/uploads/2026/03/Screenshot-2026-03-30-110526-1.webp 796w, https://myhackbox.com/wp-content/uploads/2026/03/Screenshot-2026-03-30-110526-1-300x171.webp 300w, https://myhackbox.com/wp-content/uploads/2026/03/Screenshot-2026-03-30-110526-1-768x438.webp 768w" sizes="auto, (max-width: 796px) 100vw, 796px"></a>
+</div>
+
+
+
+<div class="gb-element-f6923a2e">
+<div class="gb-text-4c515335"><span class="gb-shape"><svg aria-hidden="true" role="img" height="1em" width="1em" viewBox="0 0 320 512" xmlns="http://www.w3.org/2000/svg"><path fill="currentColor" d="M296 160H180.6l42.6-129.8C227.2 15 215.7 0 200 0H56C44 0 33.8 8.9 32.2 20.8l-32 240C-1.7 275.2 9.5 288 24 288h118.7L96.6 482.5c-3.6 15.2 8 29.5 23.3 29.5 8.4 0 16.4-4.4 20.8-12l176-304c9.3-15.9-2.2-36-20.7-36z"></path></svg></span><span class="gb-text"><a href="https://myhackbox.com/category/rats/" rel="tag">RATs</a></span></div>
+
+
+
+<h3 class="gb-text gb-text-b63f2aa3"><a href="https://myhackbox.com/craxs-rat/">Craxs RAT Android Malware (2026)</a></h3>
+
+
+
+<p class="gb-text gb-text-3a080271"><img draggable="false" role="img" class="emoji" alt="📱" src="./Home Page - My Hack Box_files/1f4f1.svg"> Introduction to Craxs RAT Craxs RAT is an Android-based Remote Access Trojan (RAT) that has gained attention within cybersecurity discussions due to its…</p>
+
+
+
+<div class="gb-element-9d058791">
+<div class="gb-text-91cd2b56"><span class="gb-text"><a href="https://myhackbox.com/author/blackwolf/">blackwolf</a></span><span class="gb-shape"><svg viewBox="0 0 16 16" class="bi bi-patch-check-fill" fill="currentColor" height="16" width="16" xmlns="http://www.w3.org/2000/svg">   <path d="M10.067.87a2.89 2.89 0 0 0-4.134 0l-.622.638-.89-.011a2.89 2.89 0 0 0-2.924 2.924l.01.89-.636.622a2.89 2.89 0 0 0 0 4.134l.637.622-.011.89a2.89 2.89 0 0 0 2.924 2.924l.89-.01.622.636a2.89 2.89 0 0 0 4.134 0l.622-.637.89.011a2.89 2.89 0 0 0 2.924-2.924l-.01-.89.636-.622a2.89 2.89 0 0 0 0-4.134l-.637-.622.011-.89a2.89 2.89 0 0 0-2.924-2.924l-.89.01zm.287 5.984-3 3a.5.5 0 0 1-.708 0l-1.5-1.5a.5.5 0 1 1 .708-.708L7 8.793l2.646-2.647a.5.5 0 0 1 .708.708"></path> </svg></span></div>
+
+
+
+<div class="gb-text gb-text-2dff696a">|</div>
+
+
+
+<div class="gb-text gb-text-0bfdf147">Published On: March 30, 2026</div>
+</div>
+</div>
+</div>
+
+<div class="gb-loop-item gb-loop-item-d04a7ee6 post-2527 post type-post status-publish format-standard has-post-thumbnail hentry category-penetration-testers tag-database-security tag-ethical-hacking tag-sql-injection-awareness tag-sqlmap-skynet tag-web-application-security">
+<div class="gb-element-9e579fea">
+<a href="https://myhackbox.com/sqlmap-skynet/"><img loading="lazy" decoding="async" width="815" height="429" alt="Sqlmap Skynet" data-media-id="2529" class="gb-media-cca79337" src="./Home Page - My Hack Box_files/SQL.webp" srcset="https://myhackbox.com/wp-content/uploads/2026/03/SQL.webp 815w, https://myhackbox.com/wp-content/uploads/2026/03/SQL-300x158.webp 300w, https://myhackbox.com/wp-content/uploads/2026/03/SQL-768x404.webp 768w" sizes="auto, (max-width: 815px) 100vw, 815px"></a>
+</div>
+
+
+
+<div class="gb-element-f6923a2e">
+<div class="gb-text-4c515335"><span class="gb-shape"><svg aria-hidden="true" role="img" height="1em" width="1em" viewBox="0 0 320 512" xmlns="http://www.w3.org/2000/svg"><path fill="currentColor" d="M296 160H180.6l42.6-129.8C227.2 15 215.7 0 200 0H56C44 0 33.8 8.9 32.2 20.8l-32 240C-1.7 275.2 9.5 288 24 288h118.7L96.6 482.5c-3.6 15.2 8 29.5 23.3 29.5 8.4 0 16.4-4.4 20.8-12l176-304c9.3-15.9-2.2-36-20.7-36z"></path></svg></span><span class="gb-text"><a href="https://myhackbox.com/category/penetration-testers/" rel="tag">Penetration Testers</a></span></div>
+
+
+
+<h3 class="gb-text gb-text-b63f2aa3"><a href="https://myhackbox.com/sqlmap-skynet/"><img draggable="false" role="img" class="emoji" alt="🛡️" src="./Home Page - My Hack Box_files/1f6e1.svg"> Sqlmap Skynet – Advanced SQL Injection Awareness &amp; Security Analysis Tool</a></h3>
+
+
+
+<p class="gb-text gb-text-3a080271"><img draggable="false" role="img" class="emoji" alt="🔐" src="./Home Page - My Hack Box_files/1f510.svg"> Introduction to Sqlmap Skynet Sqlmap Skynet is a cybersecurity awareness and database security analysis concept inspired by the popular SQL injection testing framework….</p>
+
+
+
+<div class="gb-element-9d058791">
+<div class="gb-text-91cd2b56"><span class="gb-text"><a href="https://myhackbox.com/author/blackwolf/">blackwolf</a></span><span class="gb-shape"><svg viewBox="0 0 16 16" class="bi bi-patch-check-fill" fill="currentColor" height="16" width="16" xmlns="http://www.w3.org/2000/svg">   <path d="M10.067.87a2.89 2.89 0 0 0-4.134 0l-.622.638-.89-.011a2.89 2.89 0 0 0-2.924 2.924l.01.89-.636.622a2.89 2.89 0 0 0 0 4.134l.637.622-.011.89a2.89 2.89 0 0 0 2.924 2.924l.89-.01.622.636a2.89 2.89 0 0 0 4.134 0l.622-.637.89.011a2.89 2.89 0 0 0 2.924-2.924l-.01-.89.636-.622a2.89 2.89 0 0 0 0-4.134l-.637-.622.011-.89a2.89 2.89 0 0 0-2.924-2.924l-.89.01zm.287 5.984-3 3a.5.5 0 0 1-.708 0l-1.5-1.5a.5.5 0 1 1 .708-.708L7 8.793l2.646-2.647a.5.5 0 0 1 .708.708"></path> </svg></span></div>
+
+
+
+<div class="gb-text gb-text-2dff696a">|</div>
+
+
+
+<div class="gb-text gb-text-0bfdf147">Published On: March 30, 2026</div>
+</div>
+</div>
+</div>
+
+<div class="gb-loop-item gb-loop-item-d04a7ee6 post-2523 post type-post status-publish format-standard has-post-thumbnail hentry category-bruter">
+<div class="gb-element-9e579fea">
+<a href="https://myhackbox.com/valid-mail-checker-2026/"><img loading="lazy" decoding="async" width="669" height="345" alt="Valid Mail Checker 2026" data-media-id="2525" class="gb-media-cca79337" src="./Home Page - My Hack Box_files/231.webp" srcset="https://myhackbox.com/wp-content/uploads/2026/03/231.webp 669w, https://myhackbox.com/wp-content/uploads/2026/03/231-300x155.webp 300w" sizes="auto, (max-width: 669px) 100vw, 669px"></a>
+</div>
+
+
+
+<div class="gb-element-f6923a2e">
+<div class="gb-text-4c515335"><span class="gb-shape"><svg aria-hidden="true" role="img" height="1em" width="1em" viewBox="0 0 320 512" xmlns="http://www.w3.org/2000/svg"><path fill="currentColor" d="M296 160H180.6l42.6-129.8C227.2 15 215.7 0 200 0H56C44 0 33.8 8.9 32.2 20.8l-32 240C-1.7 275.2 9.5 288 24 288h118.7L96.6 482.5c-3.6 15.2 8 29.5 23.3 29.5 8.4 0 16.4-4.4 20.8-12l176-304c9.3-15.9-2.2-36-20.7-36z"></path></svg></span><span class="gb-text"><a href="https://myhackbox.com/category/bruter/" rel="tag">Bruter</a></span></div>
+
+
+
+<h3 class="gb-text gb-text-b63f2aa3"><a href="https://myhackbox.com/valid-mail-checker-2026/">Valid Mail Checker 2026 – Advanced Email Verification Tool for Accuracy &amp; Deliverability</a></h3>
+
+
+
+<p class="gb-text gb-text-3a080271"><img draggable="false" role="img" class="emoji" alt="🔍" src="./Home Page - My Hack Box_files/1f50d.svg"> Introduction to Valid Mail Checker 2026 In the digital era of 2026, email communication remains one of the most powerful tools for businesses,…</p>
+
+
+
+<div class="gb-element-9d058791">
+<div class="gb-text-91cd2b56"><span class="gb-text"><a href="https://myhackbox.com/author/blackwolf/">blackwolf</a></span><span class="gb-shape"><svg viewBox="0 0 16 16" class="bi bi-patch-check-fill" fill="currentColor" height="16" width="16" xmlns="http://www.w3.org/2000/svg">   <path d="M10.067.87a2.89 2.89 0 0 0-4.134 0l-.622.638-.89-.011a2.89 2.89 0 0 0-2.924 2.924l.01.89-.636.622a2.89 2.89 0 0 0 0 4.134l.637.622-.011.89a2.89 2.89 0 0 0 2.924 2.924l.89-.01.622.636a2.89 2.89 0 0 0 4.134 0l.622-.637.89.011a2.89 2.89 0 0 0 2.924-2.924l-.01-.89.636-.622a2.89 2.89 0 0 0 0-4.134l-.637-.622.011-.89a2.89 2.89 0 0 0-2.924-2.924l-.89.01zm.287 5.984-3 3a.5.5 0 0 1-.708 0l-1.5-1.5a.5.5 0 1 1 .708-.708L7 8.793l2.646-2.647a.5.5 0 0 1 .708.708"></path> </svg></span></div>
+
+
+
+<div class="gb-text gb-text-2dff696a">|</div>
+
+
+
+<div class="gb-text gb-text-0bfdf147">Published On: March 30, 2026</div>
+</div>
+</div>
+</div>
+
+<div class="gb-loop-item gb-loop-item-d04a7ee6 post-2513 post type-post status-publish format-standard has-post-thumbnail hentry category-crypters tag-cybersecurity-tools tag-lime-crypter tag-malware-analysis tag-software-protection">
+<div class="gb-element-9e579fea">
+<a href="https://myhackbox.com/lime-crypter-2026/"><img loading="lazy" decoding="async" width="1536" height="1024" alt="Lime Crypter 2026" data-media-id="2519" class="gb-media-cca79337" src="./Home Page - My Hack Box_files/Lime-Crypter-.webp" srcset="https://myhackbox.com/wp-content/uploads/2026/03/Lime-Crypter-.webp 1536w, https://myhackbox.com/wp-content/uploads/2026/03/Lime-Crypter--300x200.webp 300w, https://myhackbox.com/wp-content/uploads/2026/03/Lime-Crypter--1024x683.webp 1024w, https://myhackbox.com/wp-content/uploads/2026/03/Lime-Crypter--768x512.webp 768w" sizes="auto, (max-width: 1536px) 100vw, 1536px"></a>
+</div>
+
+
+
+<div class="gb-element-f6923a2e">
+<div class="gb-text-4c515335"><span class="gb-shape"><svg aria-hidden="true" role="img" height="1em" width="1em" viewBox="0 0 320 512" xmlns="http://www.w3.org/2000/svg"><path fill="currentColor" d="M296 160H180.6l42.6-129.8C227.2 15 215.7 0 200 0H56C44 0 33.8 8.9 32.2 20.8l-32 240C-1.7 275.2 9.5 288 24 288h118.7L96.6 482.5c-3.6 15.2 8 29.5 23.3 29.5 8.4 0 16.4-4.4 20.8-12l176-304c9.3-15.9-2.2-36-20.7-36z"></path></svg></span><span class="gb-text"><a href="https://myhackbox.com/category/crypters/" rel="tag">Crypters</a></span></div>
+
+
+
+<h3 class="gb-text gb-text-b63f2aa3"><a href="https://myhackbox.com/lime-crypter-2026/">Lime Crypter 2026</a></h3>
+
+
+
+<p class="gb-text gb-text-3a080271">Lime Crypter 2026 – Overview &amp; Purpose <img draggable="false" role="img" class="emoji" alt="🔐" src="./Home Page - My Hack Box_files/1f510.svg"> What is Lime Crypter? Lime Crypter is a file-protection and code-obfuscation tool discussed mainly in cybersecurity…</p>
+
+
+
+<div class="gb-element-9d058791">
+<div class="gb-text-91cd2b56"><span class="gb-text"><a href="https://myhackbox.com/author/blackwolf/">blackwolf</a></span><span class="gb-shape"><svg viewBox="0 0 16 16" class="bi bi-patch-check-fill" fill="currentColor" height="16" width="16" xmlns="http://www.w3.org/2000/svg">   <path d="M10.067.87a2.89 2.89 0 0 0-4.134 0l-.622.638-.89-.011a2.89 2.89 0 0 0-2.924 2.924l.01.89-.636.622a2.89 2.89 0 0 0 0 4.134l.637.622-.011.89a2.89 2.89 0 0 0 2.924 2.924l.89-.01.622.636a2.89 2.89 0 0 0 4.134 0l.622-.637.89.011a2.89 2.89 0 0 0 2.924-2.924l-.01-.89.636-.622a2.89 2.89 0 0 0 0-4.134l-.637-.622.011-.89a2.89 2.89 0 0 0-2.924-2.924l-.89.01zm.287 5.984-3 3a.5.5 0 0 1-.708 0l-1.5-1.5a.5.5 0 1 1 .708-.708L7 8.793l2.646-2.647a.5.5 0 0 1 .708.708"></path> </svg></span></div>
+
+
+
+<div class="gb-text gb-text-2dff696a">|</div>
+
+
+
+<div class="gb-text gb-text-0bfdf147">Published On: March 30, 2026</div>
+</div>
+</div>
+</div>
+
+<div class="gb-loop-item gb-loop-item-d04a7ee6 post-2510 post type-post status-publish format-standard has-post-thumbnail hentry category-binders tag-black-binder-2026 tag-cybersecurity-awareness tag-digital-security tag-ethical-hacking tag-malware-education">
+<div class="gb-element-9e579fea">
+<a href="https://myhackbox.com/black-binder-2026/"><img loading="lazy" decoding="async" width="1536" height="1024" alt="Black Binder 2026" data-media-id="2518" class="gb-media-cca79337" src="./Home Page - My Hack Box_files/Futuristic-digital-binder-software-concept.webp" srcset="https://myhackbox.com/wp-content/uploads/2026/03/Futuristic-digital-binder-software-concept.webp 1536w, https://myhackbox.com/wp-content/uploads/2026/03/Futuristic-digital-binder-software-concept-300x200.webp 300w, https://myhackbox.com/wp-content/uploads/2026/03/Futuristic-digital-binder-software-concept-1024x683.webp 1024w, https://myhackbox.com/wp-content/uploads/2026/03/Futuristic-digital-binder-software-concept-768x512.webp 768w" sizes="auto, (max-width: 1536px) 100vw, 1536px"></a>
+</div>
+
+
+
+<div class="gb-element-f6923a2e">
+<div class="gb-text-4c515335"><span class="gb-shape"><svg aria-hidden="true" role="img" height="1em" width="1em" viewBox="0 0 320 512" xmlns="http://www.w3.org/2000/svg"><path fill="currentColor" d="M296 160H180.6l42.6-129.8C227.2 15 215.7 0 200 0H56C44 0 33.8 8.9 32.2 20.8l-32 240C-1.7 275.2 9.5 288 24 288h118.7L96.6 482.5c-3.6 15.2 8 29.5 23.3 29.5 8.4 0 16.4-4.4 20.8-12l176-304c9.3-15.9-2.2-36-20.7-36z"></path></svg></span><span class="gb-text"><a href="https://myhackbox.com/category/binders/" rel="tag">Binders</a></span></div>
+
+
+
+<h3 class="gb-text gb-text-b63f2aa3"><a href="https://myhackbox.com/black-binder-2026/">Black Binder 2026</a></h3>
+
+
+
+<p class="gb-text gb-text-3a080271"><img draggable="false" role="img" class="emoji" alt="📌" src="./Home Page - My Hack Box_files/1f4cc.svg"> Introduction to Black Binder Software Black Binder Software is a term commonly discussed within cybersecurity communities when analyzing modern digital threats and defensive…</p>
+
+
+
+<div class="gb-element-9d058791">
+<div class="gb-text-91cd2b56"><span class="gb-text"><a href="https://myhackbox.com/author/blackwolf/">blackwolf</a></span><span class="gb-shape"><svg viewBox="0 0 16 16" class="bi bi-patch-check-fill" fill="currentColor" height="16" width="16" xmlns="http://www.w3.org/2000/svg">   <path d="M10.067.87a2.89 2.89 0 0 0-4.134 0l-.622.638-.89-.011a2.89 2.89 0 0 0-2.924 2.924l.01.89-.636.622a2.89 2.89 0 0 0 0 4.134l.637.622-.011.89a2.89 2.89 0 0 0 2.924 2.924l.89-.01.622.636a2.89 2.89 0 0 0 4.134 0l.622-.637.89.011a2.89 2.89 0 0 0 2.924-2.924l-.01-.89.636-.622a2.89 2.89 0 0 0 0-4.134l-.637-.622.011-.89a2.89 2.89 0 0 0-2.924-2.924l-.89.01zm.287 5.984-3 3a.5.5 0 0 1-.708 0l-1.5-1.5a.5.5 0 1 1 .708-.708L7 8.793l2.646-2.647a.5.5 0 0 1 .708.708"></path> </svg></span></div>
+
+
+
+<div class="gb-text gb-text-2dff696a">|</div>
+
+
+
+<div class="gb-text gb-text-0bfdf147">Published On: March 30, 2026</div>
+</div>
+</div>
+</div>
+
+<div class="gb-loop-item gb-loop-item-d04a7ee6 post-2506 post type-post status-publish format-standard has-post-thumbnail hentry category-bruter">
+<div class="gb-element-9e579fea">
+<a href="https://myhackbox.com/wirefire-wps-2026/"><img loading="lazy" decoding="async" width="597" height="323" alt="Wire Fire WPS" data-media-id="2507" class="gb-media-cca79337" src="./Home Page - My Hack Box_files/s47556Z.webp" srcset="https://myhackbox.com/wp-content/uploads/2026/03/s47556Z.webp 597w, https://myhackbox.com/wp-content/uploads/2026/03/s47556Z-300x162.webp 300w" sizes="auto, (max-width: 597px) 100vw, 597px"></a>
+</div>
+
+
+
+<div class="gb-element-f6923a2e">
+<div class="gb-text-4c515335"><span class="gb-shape"><svg aria-hidden="true" role="img" height="1em" width="1em" viewBox="0 0 320 512" xmlns="http://www.w3.org/2000/svg"><path fill="currentColor" d="M296 160H180.6l42.6-129.8C227.2 15 215.7 0 200 0H56C44 0 33.8 8.9 32.2 20.8l-32 240C-1.7 275.2 9.5 288 24 288h118.7L96.6 482.5c-3.6 15.2 8 29.5 23.3 29.5 8.4 0 16.4-4.4 20.8-12l176-304c9.3-15.9-2.2-36-20.7-36z"></path></svg></span><span class="gb-text"><a href="https://myhackbox.com/category/bruter/" rel="tag">Bruter</a></span></div>
+
+
+
+<h3 class="gb-text gb-text-b63f2aa3"><a href="https://myhackbox.com/wirefire-wps-2026/">WireFire WPS 2026</a></h3>
+
+
+
+<p class="gb-text gb-text-3a080271">WireFire WPS Software: Educational Insight into Wireless Security Testing <img draggable="false" role="img" class="emoji" alt="📘" src="./Home Page - My Hack Box_files/1f4d8.svg"> Introduction Wireless networks are a fundamental part of modern digital life, supporting communication, education,…</p>
+
+
+
+<div class="gb-element-9d058791">
+<div class="gb-text-91cd2b56"><span class="gb-text"><a href="https://myhackbox.com/author/blackwolf/">blackwolf</a></span><span class="gb-shape"><svg viewBox="0 0 16 16" class="bi bi-patch-check-fill" fill="currentColor" height="16" width="16" xmlns="http://www.w3.org/2000/svg">   <path d="M10.067.87a2.89 2.89 0 0 0-4.134 0l-.622.638-.89-.011a2.89 2.89 0 0 0-2.924 2.924l.01.89-.636.622a2.89 2.89 0 0 0 0 4.134l.637.622-.011.89a2.89 2.89 0 0 0 2.924 2.924l.89-.01.622.636a2.89 2.89 0 0 0 4.134 0l.622-.637.89.011a2.89 2.89 0 0 0 2.924-2.924l-.01-.89.636-.622a2.89 2.89 0 0 0 0-4.134l-.637-.622.011-.89a2.89 2.89 0 0 0-2.924-2.924l-.89.01zm.287 5.984-3 3a.5.5 0 0 1-.708 0l-1.5-1.5a.5.5 0 1 1 .708-.708L7 8.793l2.646-2.647a.5.5 0 0 1 .708.708"></path> </svg></span></div>
+
+
+
+<div class="gb-text gb-text-2dff696a">|</div>
+
+
+
+<div class="gb-text gb-text-0bfdf147">Published On: March 30, 2026</div>
+</div>
+</div>
+</div>
+
+<div class="gb-loop-item gb-loop-item-d04a7ee6 post-2492 post type-post status-publish format-standard has-post-thumbnail hentry category-malware tag-cybersecurity-awareness tag-malware-education tag-remote-access-trojan tag-venom-rat">
+<div class="gb-element-9e579fea">
+<a href="https://myhackbox.com/venom-rat-2026/"><img loading="lazy" decoding="async" width="2560" height="1321" alt="Venom RAT 2026" data-media-id="2493" class="gb-media-cca79337" src="./Home Page - My Hack Box_files/Featured-Venom-scaled.webp" srcset="https://myhackbox.com/wp-content/uploads/2026/03/Featured-Venom-scaled.webp 2560w, https://myhackbox.com/wp-content/uploads/2026/03/Featured-Venom-300x155.webp 300w, https://myhackbox.com/wp-content/uploads/2026/03/Featured-Venom-1024x528.webp 1024w, https://myhackbox.com/wp-content/uploads/2026/03/Featured-Venom-768x396.webp 768w, https://myhackbox.com/wp-content/uploads/2026/03/Featured-Venom-1536x793.webp 1536w, https://myhackbox.com/wp-content/uploads/2026/03/Featured-Venom-2048x1057.webp 2048w" sizes="auto, (max-width: 2560px) 100vw, 2560px"></a>
+</div>
+
+
+
+<div class="gb-element-f6923a2e">
+<div class="gb-text-4c515335"><span class="gb-shape"><svg aria-hidden="true" role="img" height="1em" width="1em" viewBox="0 0 320 512" xmlns="http://www.w3.org/2000/svg"><path fill="currentColor" d="M296 160H180.6l42.6-129.8C227.2 15 215.7 0 200 0H56C44 0 33.8 8.9 32.2 20.8l-32 240C-1.7 275.2 9.5 288 24 288h118.7L96.6 482.5c-3.6 15.2 8 29.5 23.3 29.5 8.4 0 16.4-4.4 20.8-12l176-304c9.3-15.9-2.2-36-20.7-36z"></path></svg></span><span class="gb-text"><a href="https://myhackbox.com/category/malware/" rel="tag">Malware</a></span></div>
+
+
+
+<h3 class="gb-text gb-text-b63f2aa3"><a href="https://myhackbox.com/venom-rat-2026/">Venom RAT 2026</a></h3>
+
+
+
+<p class="gb-text gb-text-3a080271"><img draggable="false" role="img" class="emoji" alt="🔍" src="./Home Page - My Hack Box_files/1f50d.svg"> Introduction of Venom RAT 2026 Venom RAT 2026 is commonly discussed in cybersecurity awareness communities as an example of a Remote Access Trojan…</p>
+
+
+
+<div class="gb-element-9d058791">
+<div class="gb-text-91cd2b56"><span class="gb-text"><a href="https://myhackbox.com/author/blackwolf/">blackwolf</a></span><span class="gb-shape"><svg viewBox="0 0 16 16" class="bi bi-patch-check-fill" fill="currentColor" height="16" width="16" xmlns="http://www.w3.org/2000/svg">   <path d="M10.067.87a2.89 2.89 0 0 0-4.134 0l-.622.638-.89-.011a2.89 2.89 0 0 0-2.924 2.924l.01.89-.636.622a2.89 2.89 0 0 0 0 4.134l.637.622-.011.89a2.89 2.89 0 0 0 2.924 2.924l.89-.01.622.636a2.89 2.89 0 0 0 4.134 0l.622-.637.89.011a2.89 2.89 0 0 0 2.924-2.924l-.01-.89.636-.622a2.89 2.89 0 0 0 0-4.134l-.637-.622.011-.89a2.89 2.89 0 0 0-2.924-2.924l-.89.01zm.287 5.984-3 3a.5.5 0 0 1-.708 0l-1.5-1.5a.5.5 0 1 1 .708-.708L7 8.793l2.646-2.647a.5.5 0 0 1 .708.708"></path> </svg></span></div>
+
+
+
+<div class="gb-text gb-text-2dff696a">|</div>
+
+
+
+<div class="gb-text gb-text-0bfdf147">Published On: March 29, 2026</div>
+</div>
+</div>
+</div>
+</div>
+
+
+<div class="gb-element-8b9261a2 gb-query-loop-pagination">
+
+
+
+</div>
+</div>
+</div>
+</div>
+		</div>
+
+			</div>
+</article>
+		</main>
+	</div>
+
+	<div class="widget-area sidebar is-right-sidebar" id="right-sidebar">
+	<div class="inside-right-sidebar">
+		
+<div class="gb-element-c343097e">
+---Advertisement---
+</div>
+
+
+
+<div class="gb-element-0b6a5d87">
+<div class="gb-element-cd50d883">
+<h2 class="gb-text gb-text-a7913766"><strong>Follow Us</strong></h2>
+</div>
+
+
+
+<a class="gb-text-a039665d" href="https://myhackbox.com/"><span class="gb-shape"><svg aria-hidden="true" role="img" height="1em" width="1em" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg"><path fill="currentColor" d="M504 256C504 119 393 8 256 8S8 119 8 256c0 123.78 90.69 226.38 209.25 245V327.69h-63V256h63v-54.64c0-62.15 37-96.48 93.67-96.48 27.14 0 55.52 4.84 55.52 4.84v61h-31.28c-30.8 0-40.41 19.12-40.41 38.73V256h68.78l-11 71.69h-57.78V501C413.31 482.38 504 379.78 504 256z"></path></svg></span><span class="gb-text">Facebook</span></a>
+
+
+
+<a class="gb-text-224be1b0" href="https://myhackbox.com/"><span class="gb-shape"><svg aria-hidden="true" role="img" height="1em" width="1em" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg"><path fill="currentColor" d="M389.2 48h70.6L305.6 224.2 487 464H345L233.7 318.6 106.5 464H35.8L200.7 275.5 26.8 48H172.4L272.9 180.9 389.2 48zM364.4 421.8h39.1L151.1 88h-42L364.4 421.8z"></path></svg></span><span class="gb-text">Twitter X</span></a>
+
+
+
+<a class="gb-text-26334443" href="https://myhackbox.com/"><span class="gb-shape"><svg aria-hidden="true" role="img" height="1em" width="1em" viewBox="0 0 448 512" xmlns="http://www.w3.org/2000/svg"><path fill="currentColor" d="M224.1 141c-63.6 0-114.9 51.3-114.9 114.9s51.3 114.9 114.9 114.9S339 319.5 339 255.9 287.7 141 224.1 141zm0 189.6c-41.1 0-74.7-33.5-74.7-74.7s33.5-74.7 74.7-74.7 74.7 33.5 74.7 74.7-33.6 74.7-74.7 74.7zm146.4-194.3c0 14.9-12 26.8-26.8 26.8-14.9 0-26.8-12-26.8-26.8s12-26.8 26.8-26.8 26.8 12 26.8 26.8zm76.1 27.2c-1.7-35.9-9.9-67.7-36.2-93.9-26.2-26.2-58-34.4-93.9-36.2-37-2.1-147.9-2.1-184.9 0-35.8 1.7-67.6 9.9-93.9 36.1s-34.4 58-36.2 93.9c-2.1 37-2.1 147.9 0 184.9 1.7 35.9 9.9 67.7 36.2 93.9s58 34.4 93.9 36.2c37 2.1 147.9 2.1 184.9 0 35.9-1.7 67.7-9.9 93.9-36.2 26.2-26.2 34.4-58 36.2-93.9 2.1-37 2.1-147.8 0-184.8zM398.8 388c-7.8 19.6-22.9 34.7-42.6 42.6-29.5 11.7-99.5 9-132.1 9s-102.7 2.6-132.1-9c-19.6-7.8-34.7-22.9-42.6-42.6-11.7-29.5-9-99.5-9-132.1s-2.6-102.7 9-132.1c7.8-19.6 22.9-34.7 42.6-42.6 29.5-11.7 99.5-9 132.1-9s102.7-2.6 132.1 9c19.6 7.8 34.7 22.9 42.6 42.6 11.7 29.5 9 99.5 9 132.1s2.7 102.7-9 132.1z"></path></svg></span><span class="gb-text">Instagram</span></a>
+
+
+
+<a class="gb-text-24944855" href="https://myhackbox.com/"><span class="gb-shape"><svg aria-hidden="true" role="img" height="1em" width="1em" viewBox="0 0 576 512" xmlns="http://www.w3.org/2000/svg"><path fill="currentColor" d="M549.655 124.083c-6.281-23.65-24.787-42.276-48.284-48.597C458.781 64 288 64 288 64S117.22 64 74.629 75.486c-23.497 6.322-42.003 24.947-48.284 48.597-11.412 42.867-11.412 132.305-11.412 132.305s0 89.438 11.412 132.305c6.281 23.65 24.787 41.5 48.284 47.821C117.22 448 288 448 288 448s170.78 0 213.371-11.486c23.497-6.321 42.003-24.171 48.284-47.821 11.412-42.867 11.412-132.305 11.412-132.305s0-89.438-11.412-132.305zm-317.51 213.508V175.185l142.739 81.205-142.739 81.201z"></path></svg></span><span class="gb-text">YouTube</span></a>
+</div>
+
+
+
+<div class="gb-element-3f661fde">
+<div class="gb-element-2e887215">
+<h2 class="gb-text gb-text-b6bd2b0e"><strong>Recent Posts</strong></h2>
+</div>
+
+
+
+<div><div class="gb-looper-7e1ad89d">
+<div class="gb-loop-item gb-loop-item-20bb4dc3 post-2546 post type-post status-publish format-standard has-post-thumbnail hentry category-rats tag-cybersecurity-awareness tag-malware-analysis tag-remote-access-trojan tag-windows-rat tag-windows-security tag-xworm-v-3-0">
+<div class="gb-element-4f7fa150">
+<a href="https://myhackbox.com/xworm-v-3-0-cracked/"><img loading="lazy" decoding="async" width="813" height="609" alt="XWORM V 3.0 Cracked" data-media-id="2547" class="gb-media-d7ca008e" src="./Home Page - My Hack Box_files/2.webp" srcset="https://myhackbox.com/wp-content/uploads/2026/03/2.webp 813w, https://myhackbox.com/wp-content/uploads/2026/03/2-300x225.webp 300w, https://myhackbox.com/wp-content/uploads/2026/03/2-768x575.webp 768w" sizes="auto, (max-width: 813px) 100vw, 813px"></a>
+</div>
+
+
+
+<div class="gb-element-ecd12649">
+<h3 class="gb-text gb-text-93efc068"><a href="https://myhackbox.com/xworm-v-3-0-cracked/">XWORM V 3.0 Cracked</a></h3>
+
+
+
+<div class="gb-text gb-text-d9437410">March 30, 2026</div>
+</div>
+</div>
+
+<div class="gb-loop-item gb-loop-item-20bb4dc3 post-2542 post type-post status-publish format-standard has-post-thumbnail hentry category-rats tag-android-rat tag-android-rat-spynote-malware-mobile-security-android-threats-cybersecurity-awareness-mobile-malware tag-cybersecurity-awareness tag-mobile-malware tag-mobile-security tag-spynote-malware">
+<div class="gb-element-4f7fa150">
+<a href="https://myhackbox.com/spynote-x-pro/"><img loading="lazy" decoding="async" width="809" height="361" alt="SpyNote" data-media-id="2544" class="gb-media-d7ca008e" src="./Home Page - My Hack Box_files/Screenshot-2026-03-30-110446-1.webp" srcset="https://myhackbox.com/wp-content/uploads/2026/03/Screenshot-2026-03-30-110446-1.webp 809w, https://myhackbox.com/wp-content/uploads/2026/03/Screenshot-2026-03-30-110446-1-300x134.webp 300w, https://myhackbox.com/wp-content/uploads/2026/03/Screenshot-2026-03-30-110446-1-768x343.webp 768w" sizes="auto, (max-width: 809px) 100vw, 809px"></a>
+</div>
+
+
+
+<div class="gb-element-ecd12649">
+<h3 class="gb-text gb-text-93efc068"><a href="https://myhackbox.com/spynote-x-pro/">SpyNote X Pro v7.2.0.0 Cracked – Android RAT Awareness Guide (2026)</a></h3>
+
+
+
+<div class="gb-text gb-text-d9437410">March 30, 2026</div>
+</div>
+</div>
+
+<div class="gb-loop-item gb-loop-item-20bb4dc3 post-2533 post type-post status-publish format-standard has-post-thumbnail hentry category-malware tag-malware tag-stealer tag-virusthreat">
+<div class="gb-element-4f7fa150">
+<a href="https://myhackbox.com/vare-stealer/"><img loading="lazy" decoding="async" width="588" height="486" alt="Vare Stealer" data-media-id="2535" class="gb-media-d7ca008e" src="./Home Page - My Hack Box_files/Capture.png" srcset="https://myhackbox.com/wp-content/uploads/2026/03/Capture.png 588w, https://myhackbox.com/wp-content/uploads/2026/03/Capture-300x248.png 300w" sizes="auto, (max-width: 588px) 100vw, 588px"></a>
+</div>
+
+
+
+<div class="gb-element-ecd12649">
+<h3 class="gb-text gb-text-93efc068"><a href="https://myhackbox.com/vare-stealer/">Vare Stealer 2026: The Rising Cyber Threat You Must Know About</a></h3>
+
+
+
+<div class="gb-text gb-text-d9437410">March 30, 2026</div>
+</div>
+</div>
+
+<div class="gb-loop-item gb-loop-item-20bb4dc3 post-2536 post type-post status-publish format-standard has-post-thumbnail hentry category-rats">
+<div class="gb-element-4f7fa150">
+<a href="https://myhackbox.com/craxs-rat/"><img loading="lazy" decoding="async" width="796" height="454" alt="Craxs RAT" data-media-id="2539" class="gb-media-d7ca008e" src="./Home Page - My Hack Box_files/Screenshot-2026-03-30-110526-1.webp" srcset="https://myhackbox.com/wp-content/uploads/2026/03/Screenshot-2026-03-30-110526-1.webp 796w, https://myhackbox.com/wp-content/uploads/2026/03/Screenshot-2026-03-30-110526-1-300x171.webp 300w, https://myhackbox.com/wp-content/uploads/2026/03/Screenshot-2026-03-30-110526-1-768x438.webp 768w" sizes="auto, (max-width: 796px) 100vw, 796px"></a>
+</div>
+
+
+
+<div class="gb-element-ecd12649">
+<h3 class="gb-text gb-text-93efc068"><a href="https://myhackbox.com/craxs-rat/">Craxs RAT Android Malware (2026)</a></h3>
+
+
+
+<div class="gb-text gb-text-d9437410">March 30, 2026</div>
+</div>
+</div>
+
+<div class="gb-loop-item gb-loop-item-20bb4dc3 post-2527 post type-post status-publish format-standard has-post-thumbnail hentry category-penetration-testers tag-database-security tag-ethical-hacking tag-sql-injection-awareness tag-sqlmap-skynet tag-web-application-security">
+<div class="gb-element-4f7fa150">
+<a href="https://myhackbox.com/sqlmap-skynet/"><img loading="lazy" decoding="async" width="815" height="429" alt="Sqlmap Skynet" data-media-id="2529" class="gb-media-d7ca008e" src="./Home Page - My Hack Box_files/SQL.webp" srcset="https://myhackbox.com/wp-content/uploads/2026/03/SQL.webp 815w, https://myhackbox.com/wp-content/uploads/2026/03/SQL-300x158.webp 300w, https://myhackbox.com/wp-content/uploads/2026/03/SQL-768x404.webp 768w" sizes="auto, (max-width: 815px) 100vw, 815px"></a>
+</div>
+
+
+
+<div class="gb-element-ecd12649">
+<h3 class="gb-text gb-text-93efc068"><a href="https://myhackbox.com/sqlmap-skynet/"><img draggable="false" role="img" class="emoji" alt="🛡️" src="./Home Page - My Hack Box_files/1f6e1.svg"> Sqlmap Skynet – Advanced SQL Injection Awareness &amp; Security Analysis Tool</a></h3>
+
+
+
+<div class="gb-text gb-text-d9437410">March 30, 2026</div>
+</div>
+</div>
+</div></div>
+</div>
+
+
+
+<div class="gb-element-e288fdfe">
+<div class="gb-element-928ba3c1">
+<h2 class="gb-text gb-text-f8316fa8"><strong>Tag Cloud</strong></h2>
+</div>
+
+
+<p class="wp-block-tag-cloud"><a href="https://myhackbox.com/tag/android-rat/" class="tag-cloud-link tag-link-41 tag-link-position-1" style="font-size: 8pt;" aria-label="Android RAT (1 item)">Android RAT</a>
+<a href="https://myhackbox.com/tag/android-rat-spynote-malware-mobile-security-android-threats-cybersecurity-awareness-mobile-malware/" class="tag-cloud-link tag-link-40 tag-link-position-2" style="font-size: 8pt;" aria-label="Android RAT SpyNote Malware Mobile Security Android Threats Cybersecurity Awareness Mobile Malware (1 item)">Android RAT SpyNote Malware Mobile Security Android Threats Cybersecurity Awareness Mobile Malware</a>
+<a href="https://myhackbox.com/tag/black-binder-2026/" class="tag-cloud-link tag-link-16 tag-link-position-3" style="font-size: 8pt;" aria-label="Black Binder 2026 (1 item)">Black Binder 2026</a>
+<a href="https://myhackbox.com/tag/cybersecurity-awareness/" class="tag-cloud-link tag-link-10 tag-link-position-4" style="font-size: 22pt;" aria-label="Cybersecurity Awareness (4 items)">Cybersecurity Awareness</a>
+<a href="https://myhackbox.com/tag/cybersecurity-tools/" class="tag-cloud-link tag-link-22 tag-link-position-5" style="font-size: 8pt;" aria-label="Cybersecurity Tools (1 item)">Cybersecurity Tools</a>
+<a href="https://myhackbox.com/tag/database-security/" class="tag-cloud-link tag-link-26 tag-link-position-6" style="font-size: 8pt;" aria-label="Database Security (1 item)">Database Security</a>
+<a href="https://myhackbox.com/tag/digital-security/" class="tag-cloud-link tag-link-17 tag-link-position-7" style="font-size: 8pt;" aria-label="Digital Security (1 item)">Digital Security</a>
+<a href="https://myhackbox.com/tag/ethical-hacking/" class="tag-cloud-link tag-link-18 tag-link-position-8" style="font-size: 14.3pt;" aria-label="Ethical Hacking (2 items)">Ethical Hacking</a>
+<a href="https://myhackbox.com/tag/lime-crypter/" class="tag-cloud-link tag-link-19 tag-link-position-9" style="font-size: 8pt;" aria-label="Lime Crypter (1 item)">Lime Crypter</a>
+<a href="https://myhackbox.com/tag/malware/" class="tag-cloud-link tag-link-38 tag-link-position-10" style="font-size: 8pt;" aria-label="malware (1 item)">malware</a>
+<a href="https://myhackbox.com/tag/malware-analysis/" class="tag-cloud-link tag-link-20 tag-link-position-11" style="font-size: 14.3pt;" aria-label="Malware Analysis (2 items)">Malware Analysis</a>
+<a href="https://myhackbox.com/tag/malware-education/" class="tag-cloud-link tag-link-12 tag-link-position-12" style="font-size: 14.3pt;" aria-label="Malware Education (2 items)">Malware Education</a>
+<a href="https://myhackbox.com/tag/mobile-malware/" class="tag-cloud-link tag-link-44 tag-link-position-13" style="font-size: 8pt;" aria-label="Mobile Malware (1 item)">Mobile Malware</a>
+<a href="https://myhackbox.com/tag/mobile-security/" class="tag-cloud-link tag-link-43 tag-link-position-14" style="font-size: 8pt;" aria-label="Mobile Security (1 item)">Mobile Security</a>
+<a href="https://myhackbox.com/tag/remote-access-trojan/" class="tag-cloud-link tag-link-11 tag-link-position-15" style="font-size: 14.3pt;" aria-label="Remote Access Trojan (2 items)">Remote Access Trojan</a>
+<a href="https://myhackbox.com/tag/software-protection/" class="tag-cloud-link tag-link-21 tag-link-position-16" style="font-size: 8pt;" aria-label="Software Protection (1 item)">Software Protection</a>
+<a href="https://myhackbox.com/tag/spynote-malware/" class="tag-cloud-link tag-link-42 tag-link-position-17" style="font-size: 8pt;" aria-label="SpyNote Malware (1 item)">SpyNote Malware</a>
+<a href="https://myhackbox.com/tag/sql-injection-awareness/" class="tag-cloud-link tag-link-23 tag-link-position-18" style="font-size: 8pt;" aria-label="SQL Injection Awareness (1 item)">SQL Injection Awareness</a>
+<a href="https://myhackbox.com/tag/sqlmap-skynet/" class="tag-cloud-link tag-link-24 tag-link-position-19" style="font-size: 8pt;" aria-label="Sqlmap Skynet (1 item)">Sqlmap Skynet</a>
+<a href="https://myhackbox.com/tag/stealer/" class="tag-cloud-link tag-link-35 tag-link-position-20" style="font-size: 8pt;" aria-label="stealer (1 item)">stealer</a>
+<a href="https://myhackbox.com/tag/venom-rat/" class="tag-cloud-link tag-link-9 tag-link-position-21" style="font-size: 8pt;" aria-label="Venom RAT (1 item)">Venom RAT</a>
+<a href="https://myhackbox.com/tag/virusthreat/" class="tag-cloud-link tag-link-39 tag-link-position-22" style="font-size: 8pt;" aria-label="virusthreat (1 item)">virusthreat</a>
+<a href="https://myhackbox.com/tag/web-application-security/" class="tag-cloud-link tag-link-25 tag-link-position-23" style="font-size: 8pt;" aria-label="Web Application Security (1 item)">Web Application Security</a>
+<a href="https://myhackbox.com/tag/windows-rat/" class="tag-cloud-link tag-link-45 tag-link-position-24" style="font-size: 8pt;" aria-label="Windows RAT (1 item)">Windows RAT</a>
+<a href="https://myhackbox.com/tag/windows-security/" class="tag-cloud-link tag-link-47 tag-link-position-25" style="font-size: 8pt;" aria-label="Windows Security (1 item)">Windows Security</a>
+<a href="https://myhackbox.com/tag/xworm-v-3-0/" class="tag-cloud-link tag-link-46 tag-link-position-26" style="font-size: 8pt;" aria-label="XWORM V 3.0 (1 item)">XWORM V 3.0</a></p></div>
+	</div>
+</div>
+
+	</div>
+</div>
+
+
+<div class="site-footer">
+	
+<div class="gb-element-e27f1ce6">
+<span class="gb-shape gb-shape-f7eb4078 gb-shape--divider"><svg preserveAspectRatio="none" viewBox="0 0 1200 96.2" xmlns="http://www.w3.org/2000/svg"><path d="M0 96.2h1200V72.9l-50-8.9c-50-8.6-150-26.9-250-22.2C800 46.2 700 72.9 600 64 500 55.4 400 10.4 300 1.8 200-7.1 100 19.5 50 32.9L0 46.2v50z"></path></svg></span>
+
+
+
+<div class="gb-element-8e59ecc3">
+<div class="gb-element-e2e4fa3d">
+<img loading="lazy" decoding="async" width="500" height="92" class="gb-media-890b29b7" alt="" title="cropped-Logo" src="./Home Page - My Hack Box_files/cropped-Logo(1).webp" srcset="https://myhackbox.com/wp-content/uploads/2025/04/cropped-Logo.webp 500w, https://myhackbox.com/wp-content/uploads/2025/04/cropped-Logo-300x55.webp 300w" sizes="auto, (max-width: 500px) 100vw, 500px">
+
+
+
+<p class="gb-text gb-text-4c58646f"><strong>Disclaimer:</strong> All resources on myhackbox.com are for training and education only. We are not responsible for any misuse or illegal activities.</p>
+</div>
+
+
+
+<div class="gb-element-74cf7c94">
+<h3 class="gb-text gb-text-faaf3718"><strong>Categories</strong></h3>
+
+
+
+<a class="gb-text gb-text-05e54b9d" href="https://myhackbox.com/#link1">India News</a>
+
+
+
+<a class="gb-text gb-text-be65f80b" href="https://myhackbox.com/#link2">World News</a>
+
+
+
+<a class="gb-text gb-text-f85838da" href="https://myhackbox.com/#link3">Business News</a>
+
+
+
+<a class="gb-text gb-text-8431a7fe" href="https://myhackbox.com/#link4">Sports News</a>
+</div>
+
+
+
+<div class="gb-element-931ba0c9">
+<h3 class="gb-text gb-text-6095e58f"><strong><strong>Quakes Links</strong></strong></h3>
+
+
+
+<a class="gb-text gb-text-e465fc18" href="https://myhackbox.com/about-us/">About Us</a>
+
+
+
+<a class="gb-text gb-text-5f1cdc8a" href="https://myhackbox.com/contact-us/">Contact Us</a>
+
+
+
+<a class="gb-text gb-text-1e99f735" href="https://myhackbox.com/disclaimer/">Disclaimer</a>
+
+
+
+<a class="gb-text gb-text-ceae2574" href="https://myhackbox.com/privacy-policy/">Privacy Policy</a>
+</div>
+
+
+
+<div class="gb-element-ede56ef4">
+<h3 class="gb-text gb-text-187c1246"><strong>Follow Us On</strong></h3>
+
+
+
+<div class="gb-element-1da6670c">
+<div class="gb-element-10e00dcb">
+<span class="gb-shape gb-shape-f440a481"><svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24"><circle cx="6.18" cy="17.82" r="2.18" fill="currentColor"></circle><path fill="currentColor" d="M4 4.44v2.83c7.03 0 12.73 5.7 12.73 12.73h2.83c0-8.59-6.97-15.56-15.56-15.56m0 5.66v2.83c3.9 0 7.07 3.17 7.07 7.07h2.83c0-5.47-4.43-9.9-9.9-9.9"></path></svg></span>
+
+
+
+<div>
+<div class="gb-text gb-text-60fbf91b">Follow Us On Social Media</div>
+
+
+
+<div class="gb-text gb-text-a8749587">Get Latest Update On Social Media</div>
+</div>
+</div>
+
+
+
+<div class="gb-element-5c76ff14">
+<a class="gb-text-5d632718" href="https://www.facebook.com/" target="_blank" rel="noopener"><span class="gb-shape"><svg aria-hidden="true" role="img" height="1em" width="1em" viewBox="0 0 320 512" xmlns="http://www.w3.org/2000/svg"><path fill="currentColor" d="M279.14 288l14.22-92.66h-88.91v-60.13c0-25.35 12.42-50.06 52.24-50.06h40.42V6.26S260.43 0 225.36 0c-73.22 0-121.08 44.38-121.08 124.72v70.62H22.89V288h81.39v224h100.17V288z"></path></svg></span></a>
+
+
+
+<a class="gb-text-c1d5c284" href="https://x.com/" target="_blank" rel="noopener"><span class="gb-shape"><svg aria-hidden="true" role="img" height="1em" width="1em" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg"><path fill="currentColor" d="M389.2 48h70.6L305.6 224.2 487 464H345L233.7 318.6 106.5 464H35.8L200.7 275.5 26.8 48H172.4L272.9 180.9 389.2 48zM364.4 421.8h39.1L151.1 88h-42L364.4 421.8z"></path></svg></span></a>
+
+
+
+<a class="gb-text-650fe31a" href="https://web.whatsapp.com/" target="_blank" rel="noopener"><span class="gb-shape"><svg aria-hidden="true" role="img" height="1em" width="1em" viewBox="0 0 448 512" xmlns="http://www.w3.org/2000/svg"><path fill="currentColor" d="M380.9 97.1C339 55.1 283.2 32 223.9 32c-122.4 0-222 99.6-222 222 0 39.1 10.2 77.3 29.6 111L0 480l117.7-30.9c32.4 17.7 68.9 27 106.1 27h.1c122.3 0 224.1-99.6 224.1-222 0-59.3-25.2-115-67.1-157zm-157 341.6c-33.2 0-65.7-8.9-94-25.7l-6.7-4-69.8 18.3L72 359.2l-4.4-7c-18.5-29.4-28.2-63.3-28.2-98.2 0-101.7 82.8-184.5 184.6-184.5 49.3 0 95.6 19.2 130.4 54.1 34.8 34.9 56.2 81.2 56.1 130.5 0 101.8-84.9 184.6-186.6 184.6zm101.2-138.2c-5.5-2.8-32.8-16.2-37.9-18-5.1-1.9-8.8-2.8-12.5 2.8-3.7 5.6-14.3 18-17.6 21.8-3.2 3.7-6.5 4.2-12 1.4-32.6-16.3-54-29.1-75.5-66-5.7-9.8 5.7-9.1 16.3-30.3 1.8-3.7.9-6.9-.5-9.7-1.4-2.8-12.5-30.1-17.1-41.2-4.5-10.8-9.1-9.3-12.5-9.5-3.2-.2-6.9-.2-10.6-.2-3.7 0-9.7 1.4-14.8 6.9-5.1 5.6-19.4 19-19.4 46.3 0 27.3 19.9 53.7 22.6 57.4 2.8 3.7 39.1 59.7 94.8 83.8 35.2 15.2 49 16.5 66.6 13.9 10.7-1.6 32.8-13.4 37.4-26.4 4.6-13 4.6-24.1 3.2-26.4-1.3-2.5-5-3.9-10.5-6.6z"></path></svg></span></a>
+
+
+
+<a class="gb-text-6d9973da" href="https://www.instagram.com/" target="_blank" rel="noopener"><span class="gb-shape"><svg aria-hidden="true" role="img" height="1em" width="1em" viewBox="0 0 448 512" xmlns="http://www.w3.org/2000/svg"><path fill="currentColor" d="M224.1 141c-63.6 0-114.9 51.3-114.9 114.9s51.3 114.9 114.9 114.9S339 319.5 339 255.9 287.7 141 224.1 141zm0 189.6c-41.1 0-74.7-33.5-74.7-74.7s33.5-74.7 74.7-74.7 74.7 33.5 74.7 74.7-33.6 74.7-74.7 74.7zm146.4-194.3c0 14.9-12 26.8-26.8 26.8-14.9 0-26.8-12-26.8-26.8s12-26.8 26.8-26.8 26.8 12 26.8 26.8zm76.1 27.2c-1.7-35.9-9.9-67.7-36.2-93.9-26.2-26.2-58-34.4-93.9-36.2-37-2.1-147.9-2.1-184.9 0-35.8 1.7-67.6 9.9-93.9 36.1s-34.4 58-36.2 93.9c-2.1 37-2.1 147.9 0 184.9 1.7 35.9 9.9 67.7 36.2 93.9s58 34.4 93.9 36.2c37 2.1 147.9 2.1 184.9 0 35.9-1.7 67.7-9.9 93.9-36.2 26.2-26.2 34.4-58 36.2-93.9 2.1-37 2.1-147.8 0-184.8zM398.8 388c-7.8 19.6-22.9 34.7-42.6 42.6-29.5 11.7-99.5 9-132.1 9s-102.7 2.6-132.1-9c-19.6-7.8-34.7-22.9-42.6-42.6-11.7-29.5-9-99.5-9-132.1s-2.6-102.7 9-132.1c7.8-19.6 22.9-34.7 42.6-42.6 29.5-11.7 99.5-9 132.1-9s102.7-2.6 132.1 9c19.6 7.8 34.7 22.9 42.6 42.6 11.7 29.5 9 99.5 9 132.1s2.7 102.7-9 132.1z"></path></svg></span></a>
+
+
+
+<a class="gb-text-5df07c04" href="https://www.youtube.com/" target="_blank" rel="noopener"><span class="gb-shape"><svg aria-hidden="true" role="img" height="1em" width="1em" viewBox="0 0 576 512" xmlns="http://www.w3.org/2000/svg"><path fill="currentColor" d="M549.655 124.083c-6.281-23.65-24.787-42.276-48.284-48.597C458.781 64 288 64 288 64S117.22 64 74.629 75.486c-23.497 6.322-42.003 24.947-48.284 48.597-11.412 42.867-11.412 132.305-11.412 132.305s0 89.438 11.412 132.305c6.281 23.65 24.787 41.5 48.284 47.821C117.22 448 288 448 288 448s170.78 0 213.371-11.486c23.497-6.321 42.003-24.171 48.284-47.821 11.412-42.867 11.412-132.305 11.412-132.305s0-89.438-11.412-132.305zm-317.51 213.508V175.185l142.739 81.205-142.739 81.201z"></path></svg></span></a>
+</div>
+</div>
+</div>
+</div>
+
+
+
+<p class="gb-text gb-text-75a38204">© myhackbox.com • All rights reserved</p>
+</div>
+</div>
+
+		<nav id="generate-slideout-menu" class="main-navigation slideout-navigation offside offside--left" itemtype="https://schema.org/SiteNavigationElement" itemscope="">
+			<div class="inside-navigation grid-container grid-parent">
+				
+<div class="gb-element-be779e17">
+<a href="https://myhackbox.com/"><img decoding="async" class="gb-media-cb1176e5" src="./Home Page - My Hack Box_files/new-logo-lite.png" title="new-logo-lite"></a>
+</div>
+			</div><!-- .inside-navigation -->
+		</nav><!-- #site-navigation -->
+
+					<div class="slideout-overlay">
+									<button class="slideout-exit has-svg-icon">
+						<span class="gp-icon pro-close">
+				<svg viewBox="0 0 512 512" aria-hidden="true" role="img" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1em" height="1em">
+					<path d="M71.029 71.029c9.373-9.372 24.569-9.372 33.942 0L256 222.059l151.029-151.03c9.373-9.372 24.569-9.372 33.942 0 9.372 9.373 9.372 24.569 0 33.942L289.941 256l151.03 151.029c9.372 9.373 9.372 24.569 0 33.942-9.373 9.372-24.569 9.372-33.942 0L256 289.941l-151.029 151.03c-9.373 9.372-24.569 9.372-33.942 0-9.372-9.373-9.372-24.569 0-33.942L222.059 256 71.029 104.971c-9.372-9.373-9.372-24.569 0-33.942z"></path>
+				</svg>
+			</span>						<span class="screen-reader-text">Close</span>
+					</button>
+							</div>
+			<script id="rank-math-json">
+var rankMath = {"version":"1.0.266.1","ajaxurl":"https:\/\/myhackbox.com\/wp-admin\/admin-ajax.php","adminurl":"https:\/\/myhackbox.com\/wp-admin\/admin.php","endpoint":"https:\/\/myhackbox.com\/wp-json\/rankmath\/v1","security":"e9fe60abc2","restNonce":"1e8a746255","modules":{"0":"link-counter","1":"analytics","2":"seo-analysis","3":"sitemap","4":"rich-snippet","10":"content-ai","11":"instant-indexing","12":"404-monitor","13":"redirections"},"objectID":2485,"objectType":"post"};
+</script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const menuToggle = document.querySelector('.menu-toggle');
+            if (menuToggle && !menuToggle.querySelector('.custom-menu-icon')) {
+                const svg = `
+                    <span class="custom-menu-icon">
+                        <svg fill="none" viewBox="0 0 24 24" width="1.6em" height="1.6em">
+                            <path d="M22 18.0048C22 18.5544 21.5544 19 21.0048 19H12.9952C12.4456 19 12 18.5544 12 18.0048C12 17.4552 12.4456 17.0096 12.9952 17.0096H21.0048C21.5544 17.0096 22 17.4552 22 18.0048Z" fill="currentColor"></path>
+                            <path d="M22 12.0002C22 12.5499 21.5544 12.9954 21.0048 12.9954H2.99519C2.44556 12.9954 2 12.5499 2 12.0002C2 11.4506 2.44556 11.0051 2.99519 11.0051H21.0048C21.5544 11.0051 22 11.4506 22 12.0002Z" fill="currentColor"></path>
+                            <path d="M21.0048 6.99039C21.5544 6.99039 22 6.54482 22 5.99519C22 5.44556 21.5544 5 21.0048 5H8.99519C8.44556 5 8 5.44556 8 5.99519C8 6.54482 8.44556 6.99039 8.99519 6.99039H21.0048Z" fill="currentColor"></path>
+                        </svg>
+                    </span>
+                `;
+                menuToggle.insertAdjacentHTML('afterbegin', svg);
+            }
+        });
+    </script>
+    <script id="generate-a11y">
+!function(){"use strict";if("querySelector"in document&&"addEventListener"in window){var e=document.body;e.addEventListener("pointerdown",(function(){e.classList.add("using-mouse")}),{passive:!0}),e.addEventListener("keydown",(function(){e.classList.remove("using-mouse")}),{passive:!0})}}();
+</script>
+	<div class="gp-modal gp-search-modal" id="gp-search" role="dialog" aria-modal="true" aria-label="Search">
+		<div class="gp-modal__overlay" tabindex="-1" data-gpmodal-close="">
+			<div class="gp-modal__container">
+					<form role="search" method="get" class="search-modal-form" action="https://myhackbox.com/">
+		<label for="search-modal-input" class="screen-reader-text">Search for:</label>
+		<div class="search-modal-fields">
+			<input id="search-modal-input" type="search" class="search-field" placeholder="Search …" value="" name="s">
+			<button aria-label="Search"><span class="gp-icon icon-search"><svg viewBox="0 0 512 512" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="1em" height="1em"><path fill-rule="evenodd" clip-rule="evenodd" d="M208 48c-88.366 0-160 71.634-160 160s71.634 160 160 160 160-71.634 160-160S296.366 48 208 48zM0 208C0 93.125 93.125 0 208 0s208 93.125 208 208c0 48.741-16.765 93.566-44.843 129.024l133.826 134.018c9.366 9.379 9.355 24.575-.025 33.941-9.379 9.366-24.575 9.355-33.941-.025L337.238 370.987C301.747 399.167 256.839 416 208 416 93.125 416 0 322.875 0 208z"></path></svg></span></button>
+		</div>
+			</form>
+				</div>
+		</div>
+	</div>
+	<script src="./Home Page - My Hack Box_files/hoverintent-js.min.js.download" id="hoverintent-js-js"></script>
+<script src="./Home Page - My Hack Box_files/admin-bar.min.js.download" id="admin-bar-js"></script>
+<script id="generate-offside-js-extra">
+var offSide = {"side":"left"};
+//# sourceURL=generate-offside-js-extra
+</script>
+<script src="./Home Page - My Hack Box_files/offside.min.js.download" id="generate-offside-js"></script>
+<script src="./Home Page - My Hack Box_files/rank-math.js.download" id="rank-math-js"></script>
+<script id="generate-menu-js-before">
+var generatepressMenu = {"toggleOpenedSubMenus":true,"openSubMenuLabel":"Open Sub-Menu","closeSubMenuLabel":"Close Sub-Menu"};
+//# sourceURL=generate-menu-js-before
+</script>
+<script src="./Home Page - My Hack Box_files/menu.min.js.download" id="generate-menu-js"></script>
+<script src="./Home Page - My Hack Box_files/modal.js.download" id="generate-modal-js"></script>
+<script id="wp-emoji-settings" type="application/json">
+{"baseUrl":"https://s.w.org/images/core/emoji/17.0.2/72x72/","ext":".png","svgUrl":"https://s.w.org/images/core/emoji/17.0.2/svg/","svgExt":".svg","source":{"concatemoji":"https://myhackbox.com/wp-includes/js/wp-emoji-release.min.js?ver=6.9.4"}}
+</script>
+<script type="module">
+/*! This file is auto-generated */
+const a=JSON.parse(document.getElementById("wp-emoji-settings").textContent),o=(window._wpemojiSettings=a,"wpEmojiSettingsSupports"),s=["flag","emoji"];function i(e){try{var t={supportTests:e,timestamp:(new Date).valueOf()};sessionStorage.setItem(o,JSON.stringify(t))}catch(e){}}function c(e,t,n){e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(t,0,0);t=new Uint32Array(e.getImageData(0,0,e.canvas.width,e.canvas.height).data);e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(n,0,0);const a=new Uint32Array(e.getImageData(0,0,e.canvas.width,e.canvas.height).data);return t.every((e,t)=>e===a[t])}function p(e,t){e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(t,0,0);var n=e.getImageData(16,16,1,1);for(let e=0;e<n.data.length;e++)if(0!==n.data[e])return!1;return!0}function u(e,t,n,a){switch(t){case"flag":return n(e,"\ud83c\udff3\ufe0f\u200d\u26a7\ufe0f","\ud83c\udff3\ufe0f\u200b\u26a7\ufe0f")?!1:!n(e,"\ud83c\udde8\ud83c\uddf6","\ud83c\udde8\u200b\ud83c\uddf6")&&!n(e,"\ud83c\udff4\udb40\udc67\udb40\udc62\udb40\udc65\udb40\udc6e\udb40\udc67\udb40\udc7f","\ud83c\udff4\u200b\udb40\udc67\u200b\udb40\udc62\u200b\udb40\udc65\u200b\udb40\udc6e\u200b\udb40\udc67\u200b\udb40\udc7f");case"emoji":return!a(e,"\ud83e\u1fac8")}return!1}function f(e,t,n,a){let r;const o=(r="undefined"!=typeof WorkerGlobalScope&&self instanceof WorkerGlobalScope?new OffscreenCanvas(300,150):document.createElement("canvas")).getContext("2d",{willReadFrequently:!0}),s=(o.textBaseline="top",o.font="600 32px Arial",{});return e.forEach(e=>{s[e]=t(o,e,n,a)}),s}function r(e){var t=document.createElement("script");t.src=e,t.defer=!0,document.head.appendChild(t)}a.supports={everything:!0,everythingExceptFlag:!0},new Promise(t=>{let n=function(){try{var e=JSON.parse(sessionStorage.getItem(o));if("object"==typeof e&&"number"==typeof e.timestamp&&(new Date).valueOf()<e.timestamp+604800&&"object"==typeof e.supportTests)return e.supportTests}catch(e){}return null}();if(!n){if("undefined"!=typeof Worker&&"undefined"!=typeof OffscreenCanvas&&"undefined"!=typeof URL&&URL.createObjectURL&&"undefined"!=typeof Blob)try{var e="postMessage("+f.toString()+"("+[JSON.stringify(s),u.toString(),c.toString(),p.toString()].join(",")+"));",a=new Blob([e],{type:"text/javascript"});const r=new Worker(URL.createObjectURL(a),{name:"wpTestEmojiSupports"});return void(r.onmessage=e=>{i(n=e.data),r.terminate(),t(n)})}catch(e){}i(n=f(s,u,c,p))}t(n)}).then(e=>{for(const n in e)a.supports[n]=e[n],a.supports.everything=a.supports.everything&&a.supports[n],"flag"!==n&&(a.supports.everythingExceptFlag=a.supports.everythingExceptFlag&&a.supports[n]);var t;a.supports.everythingExceptFlag=a.supports.everythingExceptFlag&&!a.supports.flag,a.supports.everything||((t=a.source||{}).concatemoji?r(t.concatemoji):t.wpemoji&&t.twemoji&&(r(t.twemoji),r(t.wpemoji)))});
+//# sourceURL=https://myhackbox.com/wp-includes/js/wp-emoji-loader.min.js
+</script>
+
+<script defer="" src="./Home Page - My Hack Box_files/v8c78df7c7c0f484497ecbca7046644da1771523124516" integrity="sha512-8DS7rgIrAmghBFwoOTujcf6D9rXvH8xm8JQ1Ja01h9QX8EzXldiszufYa4IFfKdLUKTTrnSFXLDkUEOTrZQ8Qg==" data-cf-beacon="{&quot;version&quot;:&quot;2024.11.0&quot;,&quot;token&quot;:&quot;f5cd24fa23c840f69ced4c838d05555b&quot;,&quot;r&quot;:1,&quot;server_timing&quot;:{&quot;name&quot;:{&quot;cfCacheStatus&quot;:true,&quot;cfEdge&quot;:true,&quot;cfExtPri&quot;:true,&quot;cfL4&quot;:true,&quot;cfOrigin&quot;:true,&quot;cfSpeedBrain&quot;:true},&quot;location_startswith&quot;:null}}" crossorigin="anonymous"></script>
+
+
+
+
+</body></html>
